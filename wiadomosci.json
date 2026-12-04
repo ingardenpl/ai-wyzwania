@@ -1,214 +1,214 @@
 {
- "aktualizacja": "2026-11-12T08:08Z",
+ "aktualizacja": "2026-12-04T08:54Z",
  "wpisy": [
   {
-   "t": "Fewer hours and higher wages – or more burnout and surveillance: employers told to prepare for AI",
-   "u": "https://www.theguardian.com/technology/2026/nov/12/fewer-hours-and-higher-wages-or-more-burnout-and-surveillance-employers-told-to-prepare-for-ai",
-   "z": "The Guardian",
-   "d": "2026-11-12",
-   "j": "en"
-  },
-  {
-   "t": "A covariance-aware variational generative model preserving gene correlation structure in single-cell transcriptomic data",
-   "u": "https://www.nature.com/articles/s42003-026-11268-8",
-   "z": "Nature",
-   "d": "2026-11-12",
-   "j": "en"
-  },
-  {
-   "t": "United won’t let your AI agent book your flight",
-   "u": "https://www.theverge.com/ai-artificial-intelligence/1031623/united-unauthorized-ai-agents",
-   "z": "The Verge",
-   "d": "2026-11-11",
-   "j": "en"
-  },
-  {
-   "t": "Komputery stacjonarne wracają do łask – urządzenia Mini PC rewolucjonizują rynek lokalnej AI",
-   "u": "https://www.computerworld.pl/article/100054779/komputery-stacjonarne-wracaja-do-lask-urzadzenia-mini-pc-rewolucjonizuja-rynek-lokalnej-ai.html",
+   "t": "Google stawia na AI dla medycyny. MedGemma 2 powstaje na bazie otwartego modelu",
+   "u": "https://www.computerworld.pl/article/100055527/google-stawia-na-ai-dla-medycyny-medgemma-2-powstaje-na-bazie-otwartego-modelu.html",
    "z": "Computerworld",
-   "d": "2026-11-11",
+   "d": "2026-12-04",
    "j": "pl"
   },
   {
-   "t": "Taiwan’s chipmaking giant TSMC to invest $1B in Anthropic, OpenAI",
-   "u": "https://arstechnica.com/ai/2026/11/taiwans-chipmaking-giant-tsmc-to-invest-1b-in-anthropic-openai/",
-   "z": "Ars Technica",
-   "d": "2026-11-11",
-   "j": "en"
-  },
-  {
-   "t": "Big Walk used AI to fix a bug. Now the indie gaming world is having a reckoning.",
-   "u": "https://arstechnica.com/gaming/2026/11/big-walk-used-ai-to-fix-a-bug-now-the-indie-gaming-world-is-having-a-reckoning/",
-   "z": "Ars Technica",
-   "d": "2026-11-11",
-   "j": "en"
-  },
-  {
-   "t": "Google’s Tabletop AI experiment lets you build custom collaboration apps",
-   "u": "https://www.theverge.com/tech/1031526/google-tabletop-ai-experiment-waitlist-availability",
-   "z": "The Verge",
-   "d": "2026-11-11",
-   "j": "en"
-  },
-  {
-   "t": "Google DeepMind just mathematically verified key parts of Signal",
-   "u": "https://arstechnica.com/ai/2026/11/signals-encryption-just-passed-an-ai-powered-mathematical-checkup/",
-   "z": "Ars Technica",
-   "d": "2026-11-11",
-   "j": "en"
-  },
-  {
-   "t": "Adobe’s AI experiments let you walk around in photos and interview your characters",
-   "u": "https://www.theverge.com/tech/1031505/adobe-max-2026-sneaks-experiments-ai",
-   "z": "The Verge",
-   "d": "2026-11-11",
-   "j": "en"
-  },
-  {
-   "t": "AI datacentres plan on-site power stations on huge scale despite climate risks, research reveals",
-   "u": "https://www.theguardian.com/world/2026/nov/11/ai-datacentres-on-site-gas-fired-power-stations",
-   "z": "The Guardian",
-   "d": "2026-11-11",
-   "j": "en"
-  },
-  {
-   "t": "AI has made it ‘close to impossible’ to assess university coursework, regulator says",
-   "u": "https://www.theguardian.com/education/2026/nov/11/ai-close-to-impossible-assess-university-coursework-regulator",
-   "z": "The Guardian",
-   "d": "2026-11-11",
-   "j": "en"
-  },
-  {
-   "t": "From the archive: Weizenbaum’s nightmares: how the inventor of the first chatbot turned against AI – podcast",
-   "u": "https://www.theguardian.com/news/audio/2026/nov/11/from-the-archive-weizenbaums-nightmares-how-the-inventor-of-the-first-chatbot-turned-against-ai-podcast",
-   "z": "The Guardian",
-   "d": "2026-11-11",
-   "j": "en"
-  },
-  {
-   "t": "Give biologists the space to be curious, not just better tools",
-   "u": "https://www.nature.com/articles/d41586-026-03669-w",
-   "z": "Nature",
-   "d": "2026-11-11",
-   "j": "en"
-  },
-  {
-   "t": "Anthropic bought a one-person, AI-powered biotech: is this drug discovery’s future?",
-   "u": "https://www.nature.com/articles/d41586-026-03640-9",
-   "z": "Nature",
-   "d": "2026-11-11",
-   "j": "en"
-  },
-  {
-   "t": "Ring cameras go mobile as Amazon debuts AI-powered security drone and robot",
-   "u": "https://arstechnica.com/ai/2026/11/ring-cameras-go-mobile-as-amazon-debuts-ai-powered-security-drone-and-robot/",
-   "z": "Ars Technica",
-   "d": "2026-11-10",
-   "j": "en"
-  },
-  {
-   "t": "The AI Safety Debate Has Lost the Plot. We Asked 10 Experts What the Real Nightmares Are",
-   "u": "https://ainowinstitute.org/news/the-ai-safety-debate-has-lost-the-plot-we-asked-10-experts-what-the-real-nightmares-are",
-   "z": "AI Now Institute",
-   "d": "2026-11-10",
-   "j": "en"
-  },
-  {
-   "t": "The US is winning the AI race. Jensen Huang could have blown it",
-   "u": "https://www.theverge.com/ai-artificial-intelligence/1031063/jensen-huang-ai-race-us-china-spy",
-   "z": "The Verge",
-   "d": "2026-11-10",
-   "j": "en"
-  },
-  {
-   "t": "AI przynosi zwrot, ale infrastruktura i odporność firm nie nadążają",
-   "u": "https://www.computerworld.pl/article/100054764/ai-przynosi-zwrot-ale-infrastruktura-i-odpornosc-firm-nie-nadazaja.html",
+   "t": "Qualcomm zapowiada koprocesor AI dla smartfonów. Ma uruchamiać modele ze 100 mld parametrów",
+   "u": "https://www.computerworld.pl/article/100055525/qualcomm-zapowiada-koprocesor-ai-dla-smartfonow-ma-uruchamiac-modele-ze-100-mld-parametrow.html",
    "z": "Computerworld",
-   "d": "2026-11-10",
+   "d": "2026-12-04",
    "j": "pl"
   },
   {
-   "t": "Google rozwija układy dla agentów AI. Nowe TPU stawiają na poufność i duży kontekst",
-   "u": "https://www.computerworld.pl/article/100054749/google-rozwija-uklady-dla-agentow-ai-nowe-tpu-stawiaja-na-poufnosc-i-duzy-kontekst.html",
+   "t": "Generatywna AI zmienia ruch w sieciach mobilnych",
+   "u": "https://www.computerworld.pl/article/100055522/generatywna-ai-zmienia-ruch-w-sieciach-mobilnych.html",
    "z": "Computerworld",
-   "d": "2026-11-10",
+   "d": "2026-12-04",
    "j": "pl"
   },
   {
-   "t": "OpenShift 5: agenci AI w konsoli administratora i pięcioletni cykl życia",
-   "u": "https://www.computerworld.pl/article/100054694/openshift-5-agenci-ai-w-konsoli-administratora-i-piecioletni-cykl-zycia.html",
+   "t": "Rumors of the encryption AI apocalypse keep coming",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+   "z": "The Verge",
+   "d": "2026-12-03",
+   "j": "en"
+  },
+  {
+   "t": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+   "u": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+   "z": "Ars Technica",
+   "d": "2026-12-03",
+   "j": "en"
+  },
+  {
+   "t": "Google has a new game-making tool for ‘co-creation’ with AI",
+   "u": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+   "z": "The Verge",
+   "d": "2026-12-03",
+   "j": "en"
+  },
+  {
+   "t": "OpenAI slapped with a human rights complaint over its climate pollution",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+   "z": "The Verge",
+   "d": "2026-12-03",
+   "j": "en"
+  },
+  {
+   "t": "Has AI cracked encryption? - The Latest",
+   "u": "https://www.theguardian.com/news/video/2026/dec/03/has-ai-cracked-encryption-the-latest",
+   "z": "The Guardian",
+   "d": "2026-12-03",
+   "j": "en"
+  },
+  {
+   "t": "My AI shopping agent failed me on Black Friday",
+   "u": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+   "z": "The Verge",
+   "d": "2026-12-03",
+   "j": "en"
+  },
+  {
+   "t": "‘No longer a drill’: has AI cracked encryption? – The Latest",
+   "u": "https://www.theguardian.com/news/audio/2026/dec/03/no-longer-a-drill-has-ai-cracked-encryption-the-latest",
+   "z": "The Guardian",
+   "d": "2026-12-03",
+   "j": "en"
+  },
+  {
+   "t": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+   "u": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+   "z": "The Guardian",
+   "d": "2026-12-03",
+   "j": "en"
+  },
+  {
+   "t": "Is the UK government prepared for an AI attack? – podcast",
+   "u": "https://www.theguardian.com/politics/audio/2026/dec/03/is-the-uk-government-prepared-for-an-ai-attack-podcast",
+   "z": "The Guardian",
+   "d": "2026-12-03",
+   "j": "en"
+  },
+  {
+   "t": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
+   "u": "https://therecord.media/uk-cryptography-cyber-encryption",
+   "z": "The Record",
+   "d": "2026-12-03",
+   "j": "en"
+  },
+  {
+   "t": "Rethinking governance for AI at scale",
+   "u": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+   "z": "MIT Technology Review",
+   "d": "2026-12-03",
+   "j": "en"
+  },
+  {
+   "t": "Building for two complementary modes of AI work",
+   "u": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+   "z": "MIT Technology Review",
+   "d": "2026-12-03",
+   "j": "en"
+  },
+  {
+   "t": "„Slopaganda” słowem roku 2026. Jak generatywna AI zmienia skalę propagandy",
+   "u": "https://www.computerworld.pl/article/100055468/slopaganda-slowem-roku-2026-jak-generatywna-ai-zmienia-skale-propagandy.html",
    "z": "Computerworld",
-   "d": "2026-11-10",
+   "d": "2026-12-03",
    "j": "pl"
   },
   {
-   "t": "Chatbot AI zastępujący artykuł może oznaczać licencje",
-   "u": "https://legalis.pl/chatbot-ai-zastepujacy-artykul-moze-oznaczac-licencje/",
-   "z": "Legalis",
-   "d": "2026-11-10",
-   "j": "pl"
-  },
-  {
-   "t": "The public trusts scientists with AI — more than it does anyone else",
-   "u": "https://www.nature.com/articles/d41586-026-03578-y",
+   "t": "A new scaling law for biological foundation models",
+   "u": "https://www.nature.com/articles/s42256-026-01351-4",
    "z": "Nature",
-   "d": "2026-11-10",
+   "d": "2026-12-03",
    "j": "en"
   },
   {
-   "t": "The backlash about data centers might really just be about electricity",
-   "u": "https://www.technologyreview.com/2026/11/09/1148194/the-backlash-about-data-centers-might-really-just-be-about-electricity/",
-   "z": "MIT Technology Review",
-   "d": "2026-11-09",
+   "t": "VAETracer: mutation-guided lineage reconstruction and generational state inference from scRNA-seq",
+   "u": "https://www.nature.com/articles/s41467-026-78962-3",
+   "z": "Nature",
+   "d": "2026-12-03",
    "j": "en"
   },
   {
-   "t": "Fable 5.2 and Jagged AGI",
-   "u": "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
-   "z": "One Useful Thing",
-   "d": "2026-11-09",
+   "t": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+   "u": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+   "z": "Ars Technica",
+   "d": "2026-12-02",
    "j": "en"
   },
   {
-   "t": "Nancy Pelosi’s replacement is ready to regulate AI",
-   "u": "https://www.technologyreview.com/2026/11/09/1148182/nancy-pelosis-replacement-is-ready-to-regulate-ai/",
-   "z": "MIT Technology Review",
-   "d": "2026-11-09",
+   "t": "ARTEX. Automatyczne włamania za pomocą AI. Pokazy, praktyka, rekomendacje ochrony. Wbijajcie na darmowy event od sekuraka.",
+   "u": "https://sekurak.pl/artex-automatyczne-wlamania-za-pomoca-ai-pokazy-praktyka-rekomendacje-ochrony-wbijajcie-na-darmowy-event-od-sekuraka/",
+   "z": "Sekurak",
+   "d": "2026-12-02",
+   "j": "pl"
+  },
+  {
+   "t": "EU ban on AI ‘nudification' apps starts to apply",
+   "u": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+   "z": "Komisja Europejska",
+   "d": "2026-12-02",
    "j": "en"
   },
   {
-   "t": "Palantir hires a former Democratic senator as it faces scrutiny in new Congress",
-   "u": "https://ainowinstitute.org/news/palantir-hires-a-former-democratic-senator-as-it-faces-scrutiny-in-new-congress",
+   "t": "Krytyczna podatność w Microsoft 365 Copilot. Zdalna eskalacja uprawnień bez interakcji użytkownika",
+   "u": "https://sekurak.pl/krytyczna-podatnosc-w-microsoft-365-copilot-zdalna-eskalacja-uprawnien-bez-interakcji-uzytkownika/",
+   "z": "Sekurak",
+   "d": "2026-12-02",
+   "j": "pl"
+  },
+  {
+   "t": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material",
+   "u": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+   "z": "Komisja Europejska",
+   "d": "2026-12-02",
+   "j": "en"
+  },
+  {
+   "t": "A foundation model with applications in super-resolution STED microscopy",
+   "u": "https://www.nature.com/articles/s41592-026-03357-7",
+   "z": "Nature",
+   "d": "2026-12-02",
+   "j": "en"
+  },
+  {
+   "t": "What 580,000 ChatGPT messages reveal about how scientists use AI",
+   "u": "https://www.nature.com/articles/d41586-026-03898-z",
+   "z": "Nature",
+   "d": "2026-12-02",
+   "j": "en"
+  },
+  {
+   "t": "AI Now Team Updates",
+   "u": "https://ainowinstitute.org/news/announcement/ai-now-team-updates-3",
    "z": "AI Now Institute",
-   "d": "2026-11-09",
+   "d": "2026-12-01",
    "j": "en"
   },
   {
-   "t": "Innovating with AI in the special chemicals industry",
-   "u": "https://www.technologyreview.com/2026/11/09/1147654/innovating-with-ai-in-the-special-chemicals-industry/",
-   "z": "MIT Technology Review",
-   "d": "2026-11-09",
-   "j": "en"
-  },
-  {
-   "t": "2026 election breakdown: Americans vote down data centers, AI and oligarchy",
-   "u": "https://ainowinstitute.org/news/2026-election-breakdown-americans-vote-down-data-centers-ai-and-oligarchy",
+   "t": "Autonomous weapons are here. Can we control them?",
+   "u": "https://ainowinstitute.org/news/press/autonomous-weapons-are-here-can-we-control-them",
    "z": "AI Now Institute",
-   "d": "2026-11-06",
+   "d": "2026-12-01",
    "j": "en"
   },
   {
-   "t": "I watched a humanoid robot clean my apartment. It felt like a taste of the future.",
-   "u": "https://www.technologyreview.com/2026/11/06/1148090/i-watched-a-humanoid-robot-clean-my-apartment-it-felt-like-a-taste-of-the-future/",
+   "t": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+   "u": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+   "z": "Ars Technica",
+   "d": "2026-12-01",
+   "j": "en"
+  },
+  {
+   "t": "Building the next cognitive network",
+   "u": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
    "z": "MIT Technology Review",
-   "d": "2026-11-06",
+   "d": "2026-12-01",
    "j": "en"
   },
   {
-   "t": "OpenAI is already trying to shape the 2028 election",
-   "u": "https://ainowinstitute.org/news/openai-is-already-trying-to-shape-the-2028-election",
-   "z": "AI Now Institute",
-   "d": "2026-11-04",
+   "t": "Securing the enterprise with AI detection and response",
+   "u": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+   "z": "MIT Technology Review",
+   "d": "2026-12-01",
    "j": "en"
   }
  ],

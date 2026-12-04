@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-labelledby="t d">
+<title id="t">CERT Polska: zgłoszeń przybywa, incydentów znacznie szybciej</title><desc id="d"> Zgłoszenia (+10%): 2024: 601 tys.; 2025: 658,3 tys. | Incydenty (+152%): 2024: 103,4 tys.; 2025: 260,8 tys.</desc>
+<path d="M0 0 H942 L960 18 V540 H18 L0 522 Z" fill="#07080f"/>
+<path d="M0 0 H942 L960 18" fill="none" stroke="#fcee0a" stroke-width="3"/>
+<rect x="0" y="0" width="6" height="64" fill="#fcee0a"/>
+<text x="28.0" y="42.0" font-family="'Chakra Petch','Bahnschrift','Segoe UI','Arial Narrow',Arial,sans-serif" font-size="27" font-weight="700" fill="#e7e9f2" text-anchor="start" >CERT Polska: zgłoszeń przybywa, incydentów znacznie szybciej</text>
+<text x="28.0" y="70.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="16" font-weight="400" fill="#9095ad" text-anchor="start" >Zgłoszenia przyjęte i incydenty zarejestrowane przez CERT Polska (NASK), w tysiącach</text>
+<rect x="28.0" y="96" width="441.0" height="344" fill="#0b0d17" stroke="#1a2a36"/>
+<text x="42.0" y="124.0" font-family="'Chakra Petch','Bahnschrift','Segoe UI','Arial Narrow',Arial,sans-serif" font-size="19" font-weight="700" fill="#7df9ff" text-anchor="start" >Zgłoszenia (+10%)</text>
+<rect x="152.0" y="198.0" width="241.0" height="26.0" fill="#ffffff" fill-opacity="0.035"/>
+<rect x="152.0" y="198.0" width="206.9" height="26.0" fill="#9095ad"/>
+<text x="140.0" y="215.7" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#c2c6d8" text-anchor="end" >2024</text>
+<text x="368.9" y="216.1" font-family="'Chakra Petch','Bahnschrift','Segoe UI','Arial Narrow',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#fcee0a" text-anchor="start" >601 tys.</text>
+<rect x="152.0" y="340.0" width="241.0" height="26.0" fill="#ffffff" fill-opacity="0.035"/>
+<rect x="152.0" y="340.0" width="226.6" height="26.0" fill="#ff2a6d"/>
+<text x="140.0" y="357.7" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#c2c6d8" text-anchor="end" >2025</text>
+<text x="388.6" y="358.1" font-family="'Chakra Petch','Bahnschrift','Segoe UI','Arial Narrow',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#fcee0a" text-anchor="start" >658,3 tys.</text>
+<rect x="491.0" y="96" width="441.0" height="344" fill="#0b0d17" stroke="#1a2a36"/>
+<text x="505.0" y="124.0" font-family="'Chakra Petch','Bahnschrift','Segoe UI','Arial Narrow',Arial,sans-serif" font-size="19" font-weight="700" fill="#7df9ff" text-anchor="start" >Incydenty (+152%)</text>
+<rect x="615.0" y="198.0" width="241.0" height="26.0" fill="#ffffff" fill-opacity="0.035"/>
+<rect x="615.0" y="198.0" width="35.6" height="26.0" fill="#9095ad"/>
+<text x="603.0" y="215.7" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#c2c6d8" text-anchor="end" >2024</text>
+<text x="660.6" y="216.1" font-family="'Chakra Petch','Bahnschrift','Segoe UI','Arial Narrow',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#fcee0a" text-anchor="start" >103,4 tys.</text>
+<rect x="615.0" y="340.0" width="241.0" height="26.0" fill="#ffffff" fill-opacity="0.035"/>
+<rect x="615.0" y="340.0" width="89.8" height="26.0" fill="#ff2a6d"/>
+<text x="603.0" y="357.7" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#c2c6d8" text-anchor="end" >2025</text>
+<text x="714.8" y="358.1" font-family="'Chakra Petch','Bahnschrift','Segoe UI','Arial Narrow',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#fcee0a" text-anchor="start" >260,8 tys.</text>
+<rect x="28" y="452" width="14" height="14" fill="#9095ad"/>
+<text x="48.0" y="464.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13.5" font-weight="400" fill="#c2c6d8" text-anchor="start" >2024</text>
+<rect x="88.4" y="452" width="14" height="14" fill="#ff2a6d"/>
+<text x="108.4" y="464.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13.5" font-weight="400" fill="#c2c6d8" text-anchor="start" >2025</text>
+<text x="28.0" y="507.0" font-family="'IBM Plex Mono','Cascadia Mono',Consolas,'Courier New',monospace" font-size="12" font-weight="400" fill="#9095ad" text-anchor="start" >Źródło: CERT Polska (NASK), podsumowanie 2025 r. (zestawienie za grudzień 2025; raport roczny ogłoszony</text>
+<text x="28.0" y="522.0" font-family="'IBM Plex Mono','Cascadia Mono',Consolas,'Courier New',monospace" font-size="12" font-weight="400" fill="#9095ad" text-anchor="start" >8.04.2026)</text>
+<text x="934.0" y="522.0" font-family="'Chakra Petch','Bahnschrift','Segoe UI','Arial Narrow',Arial,sans-serif" font-size="11" font-weight="700" fill="#3a3f55" text-anchor="end" >NEO-LUBLIN 2049</text>
+</svg>

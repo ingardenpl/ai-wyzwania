@@ -3,7 +3,7 @@
 Użycie:  python tools/wiadomosci.py ŚCIEŻKA/wiadomosci.json
 Uruchamiany codziennie przez GitHub Actions w repozytorium publikacji (ingardenpl/ai-wyzwania,
 .github/workflows/wiadomosci.yml); lokalnie tylko do podglądu. Tylko biblioteka standardowa Pythona.
-Kanały sprawdzone 22.10.2026. Kanały mieszane (flaga True: m.in. strategia cyfrowa UE, Computerworld, Legalis,
+Kanały sprawdzone 22.10.2026; kanały o cyberbezpieczeństwie (The Record, CERT Polska, Sekurak, Niebezpiecznik) dodane 4.12.2026. Kanały mieszane (flaga True: m.in. strategia cyfrowa UE, Computerworld, Legalis,
 Panoptykon, a także działy AI serwisów, w których trafiają się wpisy ogólne) przechodzą przez filtr słów kluczowych w tytule.
 """
 from __future__ import annotations
@@ -30,6 +30,11 @@ KANALY = [
     ("Computerworld", "https://www.computerworld.pl/feed/", "pl", True),
     ("Legalis", "https://legalis.pl/feed/", "pl", True),
     ("Panoptykon", "https://panoptykon.org/rss.xml", "pl", True),
+    # cyberbezpieczeństwo (od 4.12.2026): tylko wpisy o AI
+    ("The Record", "https://therecord.media/feed", "en", True),
+    ("CERT Polska", "https://cert.pl/rss.xml", "pl", True),
+    ("Sekurak", "https://sekurak.pl/feed/", "pl", True),
+    ("Niebezpiecznik", "https://niebezpiecznik.pl/feed/", "pl", True),
 ]
 AI = re.compile(r"\b(AI|A\.I\.|SI|GenAI|LLM\w*|AGI|ChatGPT|OpenAI|Anthropic|Claude|Gemini|DeepMind|Copilot|Bielik|PLLuM|"
                 r"sztuczn\w* inteligencj\w*|artificial intelligence|machine learning|uczeni\w* maszynow\w*|"

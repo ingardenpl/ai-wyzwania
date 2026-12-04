@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-labelledby="t d">
-<title id="t">Harmonogram AI Act po omnibusie i polska ustawa</title><desc id="d"> 1.08.2024: AI Act wchodzi w życie; 2.02.2025: praktyki zakazane (art. 5), kompetencje (art. 4); 2.08.2025: modele GPAI, organy, kary; 2.08.2026: obowiązki przejrzystości (art. 50); 11.08.2026: PL: ustawa o systemach AI w mocy; 2.12.2026: nowe zakazy z omnibusu; art. 50 ust. 2 dla starszych systemów; 2.12.2027: wysokie ryzyko: załącznik III; 2.08.2028: wysokie ryzyko: załącznik I (produkty)</desc>
+<title id="t">Harmonogram AI Act po omnibusie i polska ustawa</title><desc id="d"> 1.08.2024: AI Act wchodzi w życie; 2.02.2025: praktyki zakazane (art. 5), kompetencje (art. 4); 2.08.2025: modele GPAI, organy, kary; 2.08.2026: obowiązki przejrzystości (art. 50); 11.08.2026: PL: ustawa o systemach AI w mocy; 2.12.2026: zakazy: deepfake&#x27;i intymne, CSAM; art. 50 ust. 2; 2.12.2027: wysokie ryzyko: załącznik III; 2.08.2028: wysokie ryzyko: załącznik I (produkty)</desc>
 <path d="M0 0 H942 L960 18 V540 H18 L0 522 Z" fill="#07080f"/>
 <path d="M0 0 H942 L960 18" fill="none" stroke="#fcee0a" stroke-width="3"/>
 <rect x="0" y="0" width="6" height="64" fill="#fcee0a"/>
 <text x="28.0" y="42.0" font-family="'Chakra Petch','Bahnschrift','Segoe UI','Arial Narrow',Arial,sans-serif" font-size="27" font-weight="700" fill="#e7e9f2" text-anchor="start" >Harmonogram AI Act po omnibusie i polska ustawa</text>
-<text x="28.0" y="70.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="16" font-weight="400" fill="#9095ad" text-anchor="start" >Daty stosowania przepisów · stan prawny 19.10.2026</text>
+<text x="28.0" y="70.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="16" font-weight="400" fill="#9095ad" text-anchor="start" >Daty stosowania przepisów · stan prawny 4.12.2026</text>
 <line x1="40" x2="920" y1="300" y2="300" stroke="#00f0ff" stroke-width="3"/>
 <line x1="147.9" x2="147.9" y1="292" y2="308" stroke="#9095ad"/>
 <text x="147.9" y="328.0" font-family="'IBM Plex Mono','Cascadia Mono',Consolas,'Courier New',monospace" font-size="14" font-weight="400" fill="#9095ad" text-anchor="middle" >2025</text>
@@ -41,9 +41,9 @@
 <line x1="550.1" x2="550.1" y1="300" y2="412.0" stroke="#ff003c" stroke-opacity="0.6"/>
 <circle cx="550.1" cy="300" r="7" fill="#ff003c" stroke="#07080f" stroke-width="2"/>
 <text x="550.1" y="428.0" font-family="'Chakra Petch','Bahnschrift','Segoe UI','Arial Narrow',Arial,sans-serif" font-size="15" font-weight="700" fill="#ff003c" text-anchor="middle" >2.12.2026</text>
-<text x="550.1" y="446.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="middle" >nowe zakazy z omnibusu;</text>
-<text x="550.1" y="462.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="middle" >art. 50 ust. 2 dla</text>
-<text x="550.1" y="478.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="middle" >starszych systemów</text>
+<text x="550.1" y="446.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="middle" >zakazy: deepfake&#x27;i</text>
+<text x="550.1" y="462.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="middle" >intymne, CSAM; art. 50</text>
+<text x="550.1" y="478.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="middle" >ust. 2</text>
 <line x1="759.8" x2="759.8" y1="300" y2="270.0" stroke="#ff2a6d" stroke-opacity="0.6"/>
 <circle cx="759.8" cy="300" r="7" fill="#ff2a6d" stroke="#07080f" stroke-width="2"/>
 <text x="759.8" y="254.0" font-family="'Chakra Petch','Bahnschrift','Segoe UI','Arial Narrow',Arial,sans-serif" font-size="15" font-weight="700" fill="#ff2a6d" text-anchor="middle" >2.12.2027</text>

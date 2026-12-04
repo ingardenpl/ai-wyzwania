@@ -405,11 +405,117 @@
 <li>Wielka Brytania: sądy oczekują najwyższych standardów od profesjonalnych pełnomocników; wytyczne Bar Council i Law Society (2025)</li>
 <li>Polska: samorządy pracują nad zasadami korzystania z AI</li>
 </ul>
+<h2 id="część-vi.-cyberbezpieczeństwo-i-ai">Część VI. Cyberbezpieczeństwo i AI</h2>
+<h3 id="ai-po-trzech-stronach">AI po trzech stronach</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Rola AI</th>
+<th>Przykład</th>
+<th>Pytanie prawne</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>broń</td>
+<td>agent AI prowadzi rozpoznanie i włamania (GTG-1002, 2025)</td>
+<td>kto odpowiada: sprawca, dostawca modelu? jak przypisać atak?</td>
+</tr>
+<tr>
+<td>tarcza</td>
+<td>modele wyszukują i łatają podatności (AIxCC 2025, Glasswing 2026)</td>
+<td>komu udostępnić tak silne narzędzie?</td>
+</tr>
+<tr>
+<td>cel</td>
+<td>wstrzykiwanie poleceń, zatruwanie danych</td>
+<td>jakie wymogi bezpieczeństwa (art. 15 AI Act, CRA)?</td>
+</tr>
+</tbody>
+</table>
+<h3 id="gtg-1002-kampania-szpiegowska-prowadzona-przez-ai">GTG-1002: kampania szpiegowska prowadzona przez AI</h3>
+<ul>
+<li>Wykryta przez Anthropic w połowie września 2025, opisana 13.11.2025</li>
+<li>Według oceny firmy: grupa sponsorowana przez państwo chińskie</li>
+<li>Ok. <strong>30 celów</strong>: firmy technologiczne i finansowe, chemia, administracja; kilka włamań udanych</li>
+<li>Claude Code jako agent wykonywał <strong>80–90% działań taktycznych</strong>; ludzie decydowali w 4–6 momentach</li>
+<li>Model się mylił: „halucynował” dane logowania, które nie działały</li>
+</ul>
+<h3 id="oszustwa-skala-w-polsce">Oszustwa: skala w Polsce</h3>
+<ul>
+<li>CERT Polska, 2025: <strong>658,3 tys.</strong> zgłoszeń (+10%) i <strong>260,8 tys.</strong> incydentów (+152%)</li>
+<li>Niemal wszystkie incydenty to oszustwa komputerowe, głównie phishing</li>
+<li>ENISA: phishing wspierany przez AI to podobno ponad 80% działań socjotechnicznych (początek 2025)</li>
+<li>Arup (Hongkong, 2024): deepfake „dyrektora finansowego” na wideokonferencji, 15 przelewów, ok. 25 mln USD</li>
+</ul>
+<figure>
+<img src="media/08_w_cert_polska_2025.svg" style="width:72.0%" alt="Wykres: CERT Polska przyjął 601 tys. zgłoszeń w 2024 r. i 658,3 tys. w 2025 r.; liczba incydentów wzrosła ze 103,4 tys. do 260,8 tys." />
+<figcaption aria-hidden="true">Wykres: CERT Polska przyjął 601 tys. zgłoszeń w 2024 r. i 658,3 tys. w 2025 r.; liczba incydentów wzrosła ze 103,4 tys. do 260,8 tys.</figcaption>
+</figure>
+<h3 id="ai-jako-tarcza-mythos-preview-i-project-glasswing">AI jako tarcza: Mythos Preview i Project Glasswing</h3>
+<ul>
+<li>DARPA AI Cyber Challenge (8.08.2025): systemy AI znalazły 54 z 63 podatności, załatały 43, wykryły 18 prawdziwych błędów</li>
+<li>Anthropic, 7.04.2026: model <strong>Claude Mythos Preview</strong> znajduje tysiące poważnych podatności, m.in. 27-letni błąd w OpenBSD</li>
+<li>Brak publicznego dostępu: model tylko dla obrońców krytycznego oprogramowania (Project Glasswing)</li>
+<li>Po 6 tygodniach: ponad 10 tys. zgłoszonych podatności, ale w open source załatano 75 z 530</li>
+<li>OpenAI (VIII 2026): nie można wykluczyć „krytycznej” zdolności cybernetycznej kolejnego modelu</li>
+</ul>
+<h3 id="ai-jako-cel-wstrzykiwanie-poleceń">AI jako cel: wstrzykiwanie poleceń</h3>
+<ul>
+<li>Polecenie ukryte w dokumencie, e-mailu lub na stronie przejmuje kontrolę nad modelem, który ten tekst czyta</li>
+<li>OWASP Top 10 dla aplikacji LLM (2025): zagrożenie nr 1</li>
+<li>Brytyjskie NCSC (8.12.2025): być może nigdy nie da się go w pełni wyeliminować</li>
+<li>Art. 15 ust. 5 AI Act: zatruwanie danych i modeli, przykłady kontradyktoryjne, ataki na poufność</li>
+<li>Kancelaria: agent AI z dostępem do poczty może wykonać polecenie ukryte w piśmie przeciwnika</li>
+</ul>
+<h3 id="prawo-cztery-warstwy">Prawo: cztery warstwy</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Akt</th>
+<th>AI</th>
+<th>Od kiedy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AI Act, art. 15</td>
+<td>cyberbezpieczeństwo systemów wysokiego ryzyka</td>
+<td>2.12.2027 / 2.08.2028</td>
+</tr>
+<tr>
+<td>AI Act, art. 55</td>
+<td>ochrona modeli GPAI z ryzykiem systemowym</td>
+<td>2.08.2025</td>
+</tr>
+<tr>
+<td>Akt o cyberodporności (2024/2847)</td>
+<td>zgłaszanie aktywnie wykorzystywanych podatności</td>
+<td>11.09.2026 (całość 11.12.2027)</td>
+</tr>
+<tr>
+<td>NIS2 i ustawa o KSC</td>
+<td>podmioty kluczowe i ważne</td>
+<td>nowelizacja w mocy od 3.04.2026</td>
+</tr>
+</tbody>
+</table>
 <h3 id="do-dyskusji">Do dyskusji</h3>
 <ul>
 <li>Czy sędzia powinien mieć prawo korzystać z modelu generatywnego przy pisaniu uzasadnienia? Na jakich warunkach?</li>
 <li>Czy pełnomocnik, który powołał halucynowane orzeczenie, powinien tracić wynagrodzenie (por. pytanie NSA)?</li>
 <li>Czy osobowość prawna AI rozwiązałaby problem odpowiedzialności, czy go ukryła?</li>
+<li>Kto odpowiada, gdy agent AI kancelarii wykona polecenie ukryte w piśmie przeciwnika: kancelaria, dostawca czy nikt?</li>
 </ul>
 <h3 id="podsumowanie">Podsumowanie</h3>
 <ul>
@@ -419,6 +525,7 @@
 <li>Odpowiedzialność karną ponosi człowiek; osobowość prawna AI pozostaje postulatem</li>
 <li>Systemy wspierające orzekanie to systemy wysokiego ryzyka; decyzja należy do człowieka</li>
 <li>Halucynowane orzeczenia to problem odpowiedzialności zawodowej, także w Polsce (NSA, I FZ 104/26)</li>
+<li>Cyberbezpieczeństwo: AI jest bronią, tarczą i celem; ramy prawne tworzą AI Act (art. 15, 55), akt o cyberodporności i NIS2 z ustawą o KSC</li>
 </ul>
 <h3 id="na-następne-spotkanie">Na następne spotkanie</h3>
 <ul>
@@ -437,7 +544,7 @@
 <footer class="site-foot">
   <div class="wrap">
     <p>Sztuczna inteligencja. Wyzwania społeczne, kulturowe i prawne · Wykład monograficzny · prawo · WPiA UMCS · semestr zimowy 2026/2027<br>
-    Prowadzący: dr Karol Kasprowicz, <a href="mailto:karol.kasprowicz@mail.umcs.pl">karol.kasprowicz@mail.umcs.pl</a> · Stan materiałów na 12.11.2026 · <a href="../../index.html#przewodnik" data-przewodnik>Przewodnik po stronie</a> · <a href="../../styl.html">Księga stylu</a></p>
+    Prowadzący: dr Karol Kasprowicz, <a href="mailto:karol.kasprowicz@mail.umcs.pl">karol.kasprowicz@mail.umcs.pl</a> · Stan materiałów na 04.12.2026 · <a href="../../index.html#przewodnik" data-przewodnik>Przewodnik po stronie</a> · <a href="../../styl.html">Księga stylu</a></p>
   </div>
 </footer>
 <script src="../../assets/ui.js"></script>
