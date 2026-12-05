@@ -644,3 +644,27 @@ details.wiecej .toc { margin-top: 4px; }
 .cert-form input:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
 .cert-form input:disabled, .cert-form .btn:disabled { opacity: 0.5; cursor: not-allowed; }
 .cert-podglad { display: block; width: 100%; height: auto; aspect-ratio: 297 / 210; background: #fff; border: 1px solid var(--line); box-shadow: var(--glow-c); }
+
+/* ---------- zakładka „Badania” i „Regulacje AI” (od 5.12.2026) ---------- */
+.bad-tabs { display: flex; flex-wrap: wrap; gap: 4px; margin: 1.2em 0 0.4em; border-bottom: 1px solid var(--line); }
+.bad-tabs [role="tab"] { font-family: var(--mono); font-size: 0.9rem; background: transparent; color: var(--ink-soft); border: 1px solid transparent; border-bottom: none; padding: 10px 14px; cursor: pointer; min-height: 44px; }
+.bad-tabs [role="tab"]:hover { color: var(--navy); }
+.bad-tabs [role="tab"][aria-selected="true"] { color: var(--gold); border-color: var(--line); background: var(--surface); }
+.bad-panel { padding-top: 0.6em; }
+.bad-filtry { justify-content: flex-start; margin-bottom: 1em; }
+.bad-filtry .chip { cursor: pointer; background: transparent; padding: 6px 10px; min-height: 36px; }
+.bad-lista { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 12px; }
+.bad-karta { background: var(--surface); border: 1px solid var(--line-soft); padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; }
+.bad-karta[hidden] { display: none; }
+.bad-tytul { font-size: 1.02rem; margin: 0; line-height: 1.35; overflow-wrap: anywhere; }
+.bad-meta { margin: 0; font-size: 0.85rem; color: var(--muted); overflow-wrap: anywhere; }
+.bad-tekst { margin: 0; font-size: 0.93rem; color: var(--ink-soft); }
+.bad-znaczniki { display: flex; flex-wrap: wrap; gap: 6px; margin: auto 0 0; padding-top: 4px; }
+.bad-znaczniki .tag { font-family: var(--mono); font-size: 0.72rem; border: 1px solid #2a2e40; padding: 2px 6px; color: var(--muted); text-decoration: none; }
+.bad-znaczniki .bad-kurs { color: var(--gold); border-color: var(--gold-soft); }
+.bad-znaczniki .bad-aiq { color: var(--navy); border-color: var(--line); }
+.bad-znaczniki .bad-ok { color: var(--ok); border-color: rgba(62, 240, 161, 0.5); }
+.bad-licencja { margin-top: 2em; font-size: 0.85rem; }
+.reg-ramka { width: 100%; padding: 0 16px 24px; }
+.reg-ramka iframe { display: block; width: 100%; height: calc(100vh - 140px); min-height: 560px; border: 1px solid var(--line); background: #000; }
+@media (max-width: 640px) { .reg-ramka { padding: 0 0 16px; } .reg-ramka iframe { height: 75vh; min-height: 480px; } .bad-tabs [role="tab"] { flex: 1 1 45%; } }

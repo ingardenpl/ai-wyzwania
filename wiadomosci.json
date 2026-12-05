@@ -1,94 +1,136 @@
 {
- "aktualizacja": "2026-12-04T08:54Z",
+ "aktualizacja": "2026-12-05T16:57Z",
  "wpisy": [
   {
-   "t": "Google stawia na AI dla medycyny. MedGemma 2 powstaje na bazie otwartego modelu",
-   "u": "https://www.computerworld.pl/article/100055527/google-stawia-na-ai-dla-medycyny-medgemma-2-powstaje-na-bazie-otwartego-modelu.html",
+   "t": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
+   "u": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+   "z": "The Guardian",
+   "d": "2026-12-05",
+   "j": "en"
+  },
+  {
+   "t": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+   "u": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+   "z": "The Guardian",
+   "d": "2026-12-05",
+   "j": "en"
+  },
+  {
+   "t": "Trust me, I’m a doctor … or am I? The AI medical influencers hawking you supplements you don’t need",
+   "u": "https://www.theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need",
+   "z": "The Guardian",
+   "d": "2026-12-05",
+   "j": "en"
+  },
+  {
+   "t": "Samochód ma sam wykrywać usterki, zanim trafią do serwisu. Sonatus i Qualcomm wprowadzają AI do aut",
+   "u": "https://www.computerworld.pl/article/100055604/samochod-ma-sam-wykrywac-usterki-zanim-trafia-do-serwisu-sonatus-i-qualcomm-wprowadzaja-ai-do-aut.html",
    "z": "Computerworld",
-   "d": "2026-12-04",
+   "d": "2026-12-05",
    "j": "pl"
   },
   {
-   "t": "Qualcomm zapowiada koprocesor AI dla smartfonów. Ma uruchamiać modele ze 100 mld parametrów",
-   "u": "https://www.computerworld.pl/article/100055525/qualcomm-zapowiada-koprocesor-ai-dla-smartfonow-ma-uruchamiac-modele-ze-100-mld-parametrow.html",
-   "z": "Computerworld",
-   "d": "2026-12-04",
-   "j": "pl"
+   "t": "There is a world in which we drown in AI slop, and one where we fight for the BBC. Now’s the time to decide | Gaby Hinsliff",
+   "u": "https://www.theguardian.com/commentisfree/2026/dec/05/ai-slop-bbc-licence-fee-streamers-public-broadcaster",
+   "z": "The Guardian",
+   "d": "2026-12-05",
+   "j": "en"
   },
   {
-   "t": "Generatywna AI zmienia ruch w sieciach mobilnych",
-   "u": "https://www.computerworld.pl/article/100055522/generatywna-ai-zmienia-ruch-w-sieciach-mobilnych.html",
-   "z": "Computerworld",
-   "d": "2026-12-04",
-   "j": "pl"
+   "t": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+   "u": "https://www.nature.com/articles/d41586-026-03994-0",
+   "z": "Nature",
+   "d": "2026-12-05",
+   "j": "en"
   },
   {
    "t": "Rumors of the encryption AI apocalypse keep coming",
    "u": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
    "z": "The Verge",
-   "d": "2026-12-03",
+   "d": "2026-12-04",
    "j": "en"
   },
   {
-   "t": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-   "u": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+   "t": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+   "u": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+   "z": "The Record",
+   "d": "2026-12-04",
+   "j": "en"
+  },
+  {
+   "t": "Ars Live: How to make sure AI benefits society",
+   "u": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
    "z": "Ars Technica",
-   "d": "2026-12-03",
-   "j": "en"
-  },
-  {
-   "t": "Google has a new game-making tool for ‘co-creation’ with AI",
-   "u": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-   "z": "The Verge",
-   "d": "2026-12-03",
+   "d": "2026-12-04",
    "j": "en"
   },
   {
    "t": "OpenAI slapped with a human rights complaint over its climate pollution",
    "u": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
    "z": "The Verge",
-   "d": "2026-12-03",
+   "d": "2026-12-04",
    "j": "en"
   },
   {
-   "t": "Has AI cracked encryption? - The Latest",
-   "u": "https://www.theguardian.com/news/video/2026/dec/03/has-ai-cracked-encryption-the-latest",
-   "z": "The Guardian",
-   "d": "2026-12-03",
-   "j": "en"
-  },
-  {
-   "t": "My AI shopping agent failed me on Black Friday",
-   "u": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-   "z": "The Verge",
-   "d": "2026-12-03",
-   "j": "en"
-  },
-  {
-   "t": "‘No longer a drill’: has AI cracked encryption? – The Latest",
-   "u": "https://www.theguardian.com/news/audio/2026/dec/03/no-longer-a-drill-has-ai-cracked-encryption-the-latest",
-   "z": "The Guardian",
-   "d": "2026-12-03",
-   "j": "en"
-  },
-  {
-   "t": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
-   "u": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
-   "z": "The Guardian",
-   "d": "2026-12-03",
-   "j": "en"
-  },
-  {
-   "t": "Is the UK government prepared for an AI attack? – podcast",
-   "u": "https://www.theguardian.com/politics/audio/2026/dec/03/is-the-uk-government-prepared-for-an-ai-attack-podcast",
-   "z": "The Guardian",
-   "d": "2026-12-03",
-   "j": "en"
-  },
-  {
-   "t": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
-   "u": "https://therecord.media/uk-cryptography-cyber-encryption",
+   "t": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
+   "u": "https://therecord.media/artificial-intelligence-doj-regulation",
    "z": "The Record",
+   "d": "2026-12-04",
+   "j": "en"
+  },
+  {
+   "t": "DoorDash systems were hacked using ‘automated AI tools’",
+   "u": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+   "z": "The Verge",
+   "d": "2026-12-04",
+   "j": "en"
+  },
+  {
+   "t": "DoorDash says AI tools used to steal user data",
+   "u": "https://therecord.media/doordash-data-breach-used-ai-tools",
+   "z": "The Record",
+   "d": "2026-12-04",
+   "j": "en"
+  },
+  {
+   "t": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+   "u": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+   "z": "The Verge",
+   "d": "2026-12-04",
+   "j": "en"
+  },
+  {
+   "t": "HPE przenosi AI na brzeg sieci i daje firmom lokalną kontrolę nad chmurą",
+   "u": "https://www.computerworld.pl/article/100055544/hpe-przenosi-ai-na-brzeg-sieci-i-daje-firmom-lokalna-kontrole-nad-chmura.html",
+   "z": "Computerworld",
+   "d": "2026-12-04",
+   "j": "pl"
+  },
+  {
+   "t": "Machine learning for ecology",
+   "u": "https://www.nature.com/articles/s41592-026-03399-x",
+   "z": "Nature",
+   "d": "2026-12-04",
+   "j": "en"
+  },
+  {
+   "t": "Simulating the cell: from prediction to planning",
+   "u": "https://www.nature.com/articles/s41592-026-03359-5",
+   "z": "Nature",
+   "d": "2026-12-04",
+   "j": "en"
+  },
+  {
+   "t": "What the world’s biggest AI research conference reveals about the future of the field",
+   "u": "https://www.nature.com/articles/d41586-026-02726-8",
+   "z": "Nature",
+   "d": "2026-12-04",
+   "j": "en"
+  },
+  {
+   "t": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+   "u": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+   "z": "Ars Technica",
    "d": "2026-12-03",
    "j": "en"
   },
@@ -103,27 +145,6 @@
    "t": "Building for two complementary modes of AI work",
    "u": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
    "z": "MIT Technology Review",
-   "d": "2026-12-03",
-   "j": "en"
-  },
-  {
-   "t": "„Slopaganda” słowem roku 2026. Jak generatywna AI zmienia skalę propagandy",
-   "u": "https://www.computerworld.pl/article/100055468/slopaganda-slowem-roku-2026-jak-generatywna-ai-zmienia-skale-propagandy.html",
-   "z": "Computerworld",
-   "d": "2026-12-03",
-   "j": "pl"
-  },
-  {
-   "t": "A new scaling law for biological foundation models",
-   "u": "https://www.nature.com/articles/s42256-026-01351-4",
-   "z": "Nature",
-   "d": "2026-12-03",
-   "j": "en"
-  },
-  {
-   "t": "VAETracer: mutation-guided lineage reconstruction and generational state inference from scRNA-seq",
-   "u": "https://www.nature.com/articles/s41467-026-78962-3",
-   "z": "Nature",
    "d": "2026-12-03",
    "j": "en"
   },
@@ -163,20 +184,6 @@
    "j": "en"
   },
   {
-   "t": "A foundation model with applications in super-resolution STED microscopy",
-   "u": "https://www.nature.com/articles/s41592-026-03357-7",
-   "z": "Nature",
-   "d": "2026-12-02",
-   "j": "en"
-  },
-  {
-   "t": "What 580,000 ChatGPT messages reveal about how scientists use AI",
-   "u": "https://www.nature.com/articles/d41586-026-03898-z",
-   "z": "Nature",
-   "d": "2026-12-02",
-   "j": "en"
-  },
-  {
    "t": "AI Now Team Updates",
    "u": "https://ainowinstitute.org/news/announcement/ai-now-team-updates-3",
    "z": "AI Now Institute",
@@ -200,13 +207,6 @@
   {
    "t": "Building the next cognitive network",
    "u": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-   "z": "MIT Technology Review",
-   "d": "2026-12-01",
-   "j": "en"
-  },
-  {
-   "t": "Securing the enterprise with AI detection and response",
-   "u": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
    "z": "MIT Technology Review",
    "d": "2026-12-01",
    "j": "en"
