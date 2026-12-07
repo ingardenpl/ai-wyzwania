@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-07T10:33Z",
+ "aktualizacja": "2026-12-07T10:40Z",
  "wpisy": [
   {
    "t": "AI zmienia model biznesowy software house’ów",
@@ -33,6 +33,27 @@
    "t": "French out, AI in? What to teach kids in 2026 – podcast",
    "u": "https://www.theguardian.com/news/audio/2026/dec/07/french-out-ai-in-what-to-teach-kids-in-2026-podcast",
    "z": "The Guardian",
+   "d": "2026-12-07",
+   "j": "en"
+  },
+  {
+   "t": "Will vibe-coded software help your research?",
+   "u": "https://www.nature.com/articles/d41586-026-03814-5",
+   "z": "Nature",
+   "d": "2026-12-07",
+   "j": "en"
+  },
+  {
+   "t": "AI agents for biology",
+   "u": "https://www.nature.com/articles/s41592-026-03418-x",
+   "z": "Nature",
+   "d": "2026-12-07",
+   "j": "en"
+  },
+  {
+   "t": "Ensemble-conditioned inverse folding enables scalable and diverse protein binder design",
+   "u": "https://www.nature.com/articles/s42003-026-10807-7",
+   "z": "Nature",
    "d": "2026-12-07",
    "j": "en"
   },
@@ -86,23 +107,9 @@
    "j": "pl"
   },
   {
-   "t": "Assessment of trends in variations of mutation-induced protein–protein interactions using a protein language-driven method",
-   "u": "https://www.nature.com/articles/s41467-026-80260-x",
-   "z": "Nature",
-   "d": "2026-12-06",
-   "j": "en"
-  },
-  {
    "t": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
    "u": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
    "z": "The Verge",
-   "d": "2026-12-05",
-   "j": "en"
-  },
-  {
-   "t": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
-   "u": "https://www.nature.com/articles/d41586-026-03994-0",
-   "z": "Nature",
    "d": "2026-12-05",
    "j": "en"
   },
@@ -138,13 +145,6 @@
    "t": "DoorDash says AI tools used to steal user data",
    "u": "https://therecord.media/doordash-data-breach-used-ai-tools",
    "z": "The Record",
-   "d": "2026-12-04",
-   "j": "en"
-  },
-  {
-   "t": "Machine learning for ecology",
-   "u": "https://www.nature.com/articles/s41592-026-03399-x",
-   "z": "Nature",
    "d": "2026-12-04",
    "j": "en"
   },

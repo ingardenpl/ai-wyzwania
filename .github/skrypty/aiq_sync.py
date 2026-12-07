@@ -12,20 +12,30 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import re
 import sys
 import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DOMYSLNY = ROOT / "04_zrodla" / "aiq" / "badania_aiq.json"
-BAZA = "https://aiqedu.pl/mapa-regulacji-ai/js/data/"
+MAPA = "https://aiqedu.pl/mapa-regulacji-ai/"
 UA = {"User-Agent": "kurs-ai-wyzwania-badania/1.0 (+https://ingardenpl.github.io/ai-wyzwania/)"}
 
 
-def pobierz(nazwa: str) -> str:
-    req = urllib.request.Request(BAZA + nazwa, headers=UA)
+def pobierz(adres: str) -> str:
+    req = urllib.request.Request(MAPA + adres, headers=UA)
     with urllib.request.urlopen(req, timeout=90) as r:
         return r.read().decode("utf-8")
+
+
+def wersja() -> str:
+    """Numer wydania mapy (?v=RRRRMMDDx) z jej strony. Bez niego serwer oddaje z pamięci podręcznej kopię
+    sprzed nawet 30 dni (Cache-Control: immutable), więc zakładka nie nadążałaby za AIQ."""
+    m = re.search(r"js/data/[\w./-]+\.js\?v=([\w.-]+)", pobierz(""))
+    if not m:
+        raise ValueError("brak numeru wersji na stronie mapy")
+    return m.group(1)
 
 
 def literal(js: str, zmienna: str):
@@ -63,8 +73,9 @@ def pl(x):
 def main(argv: list[str]) -> int:
     cel = Path(argv[0]) if argv else DOMYSLNY
     try:
-        research = literal(pobierz("research.js"), "RESEARCH")
-        safety = literal(pobierz("safety.js"), "SAFETY")
+        v = wersja()
+        research = literal(pobierz(f"js/data/research.js?v={v}"), "RESEARCH")
+        safety = literal(pobierz(f"js/data/safety.js?v={v}"), "SAFETY")
     except Exception as e:  # sieć, zmiana formatu: zostaje poprzedni plik
         print(f"AIQ: nie udało się pobrać danych ({e}); zostaje poprzedni plik {cel}")
         return 0
@@ -86,7 +97,7 @@ def main(argv: list[str]) -> int:
            "badania": badania, "cyber": cyber}
     cel.parent.mkdir(parents=True, exist_ok=True)
     cel.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8", newline="\n")
-    print(f"AIQ: {len(badania)} badań i {len(cyber)} pozycji o cyberbezpieczeństwie -> {cel}")
+    print(f"AIQ (wydanie {v}): {len(badania)} badań i {len(cyber)} pozycji o cyberbezpieczeństwie -> {cel}")
     return 0
 
 
