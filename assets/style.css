@@ -589,6 +589,7 @@ html.zoom-on, html.zoom-on body { overflow: hidden; }
 @media (max-width: 600px) { .radio-v { display: none; } .radio-n { max-width: 9em; } .radio { left: 8px; bottom: 8px; } }
 @media print { .radio { display: none; } }
 html.ex-full-on .radio, html.zoom-on .radio { display: none; }
+@media (max-width: 640px) { html.mapa-wl .radio:not(.gra) { display: none; } }
 
 /* ---------------------------------------------------------------- pasek „SIEĆ · AI na świecie” (ui.js) */
 .siec-pasek { display: flex; align-items: center; gap: 8px; margin: 8px 0 0; padding: 4px 6px 4px 10px; border: 1px solid var(--navy);

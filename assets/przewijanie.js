@@ -136,6 +136,7 @@
     ramka.appendChild(oslona); rzad.appendChild(przel);
     function ustaw(on) {
       oslona.hidden = on;
+      document.documentElement.classList.toggle("mapa-wl", on);   // telefon: radio nie zasłania przycisków mapy
       przel.textContent = on ? T("Wróć do przewijania strony") : T("Steruj mapą");
     }
     function wlacz() { ustaw(true); f.focus(); }
