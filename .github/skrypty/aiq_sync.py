@@ -85,7 +85,8 @@ def main(argv: list[str]) -> int:
                 "region": r.get("region", ""), "method": r.get("method", ""), "finding": pl(r.get("finding")),
                 "note": pl(r.get("note")), "tags": r.get("tags", []), "verified": r.get("verified", "")}
                for r in research]
-    cyber = [{"id": s["id"], "kind": s.get("kind", ""), "date": s.get("date", ""), "parties": s.get("parties", []),
+    # bez id: strona go nie używa, a identyfikatory spraw karnych bywały tworzone od nazwisk
+    cyber = [{"kind": s.get("kind", ""), "date": s.get("date", ""), "parties": s.get("parties", []),
               "title": pl(s.get("title")), "summary": pl(s.get("summary")), "url": s.get("url", ""),
               "tags": s.get("tags", []), "conf": s.get("conf", ""), "status": s.get("status", "")}
              for s in safety.get("items", []) if s.get("cat") == "cyber"]
