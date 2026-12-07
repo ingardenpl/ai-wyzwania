@@ -203,6 +203,10 @@
       groups.forEach(function (g) {
         var any = Array.prototype.some.call(g.querySelectorAll(inp.getAttribute("data-search")), function (el) { return !el.hidden && !el.classList.contains("s-miss"); });
         g.classList.toggle("s-miss", !any);
+        // zwinięta dzielnica z trafieniami otwiera się na czas szukania, potem wraca do poprzedniego stanu
+        var d = g.querySelector("details.bib-mod");
+        if (d && words.length) { if (!d.dataset.przed) d.dataset.przed = d.open ? "1" : "0"; d.open = any; }
+        else if (d && d.dataset.przed) { d.open = d.dataset.przed === "1"; delete d.dataset.przed; }
       });
       if (count) count.textContent = words.length ? T("Znaleziono: {0}", [shown]) : "";
     }

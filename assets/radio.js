@@ -263,9 +263,17 @@
     var u = czytaj(), sid = u.sid || ["bystrzyca", "rdzen", "deszcz", "wolne"][u.stacja || 0];
     stacja = Math.max(0, STACJE.map(function (s) { return s.id; }).indexOf(sid));
     var box = el("div", "radio"); box.setAttribute("role", "region"); box.setAttribute("aria-label", "Radio NEO-LUBLIN");
-    var ikona = el("span", "radio-ik", "📻"); ikona.setAttribute("aria-hidden", "true");
+    // zwinięte do ikony, żeby nie zasłaniać treści; wybór zapamiętany w tej przeglądarce
+    var ikona = el("button", "radio-ik", "📻"), otw = u.otwarte === true; ikona.type = "button";
+    function zwin() {
+      box.classList.toggle("zwin", !otw);
+      ikona.setAttribute("aria-expanded", String(otw));
+      ikona.setAttribute("aria-label", otw ? T("Radio: ukryj sterowanie") : T("Radio: pokaż sterowanie"));
+    }
+    ikona.addEventListener("click", function () { otw = !otw; u.otwarte = otw; pisz(u); zwin(); });
+    zwin();
     var nazwa = el("span", "radio-n");
-    var play = el("button", "radio-b", "▶"); play.type = "button";
+    var play = el("button", "radio-b radio-play", "▶"); play.type = "button";
     var dalej = el("button", "radio-b", "⏭"); dalej.type = "button"; dalej.setAttribute("aria-label", T("Następna stacja"));
     var vol = el("input", "radio-v"); vol.type = "range"; vol.min = 0; vol.max = 100; vol.value = u.glosnosc == null ? 50 : u.glosnosc; vol.setAttribute("aria-label", T("Głośność"));
     var lic = el("a", "radio-l"); lic.target = "_blank"; lic.rel = "noopener license"; lic.hidden = true;

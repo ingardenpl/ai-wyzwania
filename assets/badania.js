@@ -27,6 +27,8 @@
   function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
   function norm(s) { return String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ł/g, "l"); }
 
+  function tekst(r) { return norm([r.title, r.authors, r.venue, r.finding, r.summary, (r.tags || []).join(" "), r.year, r.date].join(" ")); }
+
   // jedna karta: tytuł z linkiem, metryczka, ustalenie, znaczniki
   function karta(r) {
     var li = el("li", "bad-karta");
@@ -46,7 +48,6 @@
     if (r.verified === "h" || r.conf === "h") z.appendChild(el("span", "tag bad-ok", "sprawdzone w źródle"));
     if (r.modul) { var m = el("a", "tag", "temat " + (+r.modul)); m.href = "moduly/" + r.modulSlug + "/wiedza.html"; z.appendChild(m); }
     li.appendChild(z);
-    li._tekst = norm([r.title, r.authors, r.venue, r.finding, r.summary, (r.tags || []).join(" "), r.year, r.date].join(" "));
     return li;
   }
 
@@ -66,13 +67,26 @@
     }
     chip("", "wszystko", wpisy.length);
     kolejnosc.forEach(function (g) { chip(g, etykietyGrup[g] || RODZAJE[g] || g, grupy[g].length); });
-    var karty = wpisy.slice().sort(function (a, b) { return String(b.year || b.date || "").localeCompare(String(a.year || a.date || "")); }).map(function (r) { var k = karta(r); k._grupa = grupuj(r) || "inne"; return k; });
-    karty.forEach(function (k) { lista.appendChild(k); });
-    function rysuj() {
-      var q = norm(szukaj.value.trim()), n = 0;
-      karty.forEach(function (k) { var ok = (!wybrana || k._grupa === wybrana) && (!q || k._tekst.indexOf(q) >= 0); k.hidden = !ok; if (ok) n++; });
-      licz.textContent = n + " z " + wpisy.length;
+    // po 24 karty: wszystkie naraz dawały na telefonie 180 ekranów przewijania
+    var NA_RAZ = 24, widac = 0, pasuja = [], wiecej = el("button", "btn ghost bad-wiecej");
+    wiecej.type = "button"; lista.parentNode.insertBefore(wiecej, lista.nextSibling);
+    var karty = wpisy.slice().sort(function (a, b) { return String(b.year || b.date || "").localeCompare(String(a.year || a.date || "")); }).map(function (r) { return { r: r, grupa: grupuj(r) || "inne", tekst: tekst(r), li: null }; });
+    function dopisz() {
+      var pierwsza = null;
+      pasuja.slice(widac, widac + NA_RAZ).forEach(function (k) { k.li = k.li || karta(k.r); lista.appendChild(k.li); pierwsza = pierwsza || k.li; });
+      widac = Math.min(widac + NA_RAZ, pasuja.length);
+      var reszta = pasuja.length - widac;
+      wiecej.hidden = !reszta;
+      wiecej.textContent = "Pokaż kolejne " + Math.min(NA_RAZ, reszta) + " (zostało " + reszta + ")";
+      licz.textContent = !pasuja.length ? "Nic nie pasuje. Zmień słowo albo kategorię." : "Znaleziono " + pasuja.length + " z " + wpisy.length + (reszta ? ", widać " + widac : "");
+      return pierwsza;
     }
+    function rysuj() {
+      var q = norm(szukaj.value.trim());
+      pasuja = karty.filter(function (k) { return (!wybrana || k.grupa === wybrana) && (!q || k.tekst.indexOf(q) >= 0); });
+      lista.textContent = ""; widac = 0; dopisz();
+    }
+    wiecej.addEventListener("click", function () { var k = dopisz(), a = k && k.querySelector("a"); if (a) a.focus({ preventScroll: true }); });
     szukaj.addEventListener("input", rysuj);
     rysuj();
   }
@@ -90,7 +104,11 @@
     var tabs = [].slice.call(document.querySelectorAll('[role="tab"][data-pz]'));
     if (!tabs.length) return;
     tabs.forEach(function (t, i) {
-      t.addEventListener("click", function () { pokaz(t.dataset.pz); history.replaceState(null, "", "#" + t.dataset.pz); });
+      t.addEventListener("click", function () {
+        pokaz(t.dataset.pz); history.replaceState(null, "", "#" + t.dataset.pz);
+        // zmiana działu z głębi listy: wracamy do jej początku
+        var pasek = t.parentNode; if (pasek.getBoundingClientRect().top < 0) pasek.scrollIntoView({ block: "start" });
+      });
       t.addEventListener("keydown", function (e) {
         var j = e.key === "ArrowRight" ? i + 1 : e.key === "ArrowLeft" ? i - 1 : null;
         if (j === null) return;
