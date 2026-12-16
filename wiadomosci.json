@@ -1,17 +1,87 @@
 {
- "aktualizacja": "2026-12-16T14:55Z",
+ "aktualizacja": "2026-12-16T21:29Z",
  "wpisy": [
   {
-   "t": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-   "u": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+   "t": "Warner plans AI focus as Senate Intel Committee chair",
+   "u": "https://therecord.media/warner-senate-intelligence-ai",
+   "z": "The Record",
+   "d": "2026-12-16",
+   "j": "en"
+  },
+  {
+   "t": "Australia grapples with dozens of cyberattacks as PM blames AI",
+   "u": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
+   "z": "The Record",
+   "d": "2026-12-16",
+   "j": "en"
+  },
+  {
+   "t": "Google scraps plan to force schools to allow AI summaries to use search",
+   "u": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
    "z": "The Verge",
    "d": "2026-12-16",
    "j": "en"
   },
   {
-   "t": "Bots have taken over the internet. The data confirms it",
-   "u": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-   "z": "MIT Technology Review",
+   "t": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
+   "u": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
+   "z": "The Guardian",
+   "d": "2026-12-16",
+   "j": "en"
+  },
+  {
+   "t": "States sue AI giants to halt development of new models",
+   "u": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
+   "z": "The Record",
+   "d": "2026-12-16",
+   "j": "en"
+  },
+  {
+   "t": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+   "u": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+   "z": "Ars Technica",
+   "d": "2026-12-16",
+   "j": "en"
+  },
+  {
+   "t": "Meta planned to scan and destroy books to train AI systems, documents show",
+   "u": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
+   "z": "The Guardian",
+   "d": "2026-12-16",
+   "j": "en"
+  },
+  {
+   "t": "OpenAI thinks AI agents need to get simpler",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+   "z": "The Verge",
+   "d": "2026-12-16",
+   "j": "en"
+  },
+  {
+   "t": "You can talk to Muse on Meta’s AI smart glasses now",
+   "u": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+   "z": "The Verge",
+   "d": "2026-12-16",
+   "j": "en"
+  },
+  {
+   "t": "Google’s hard stance on AI search in schools just cost it $1 billion",
+   "u": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+   "z": "Ars Technica",
+   "d": "2026-12-16",
+   "j": "en"
+  },
+  {
+   "t": "They were laid off in the AI boom. But they’re still betting on tech",
+   "u": "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
+   "z": "The Guardian",
+   "d": "2026-12-16",
+   "j": "en"
+  },
+  {
+   "t": "Photoshop and Lightroom will let you disable generative AI",
+   "u": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+   "z": "The Verge",
    "d": "2026-12-16",
    "j": "en"
   },
@@ -23,16 +93,16 @@
    "j": "en"
   },
   {
-   "t": "Modernizing enterprise infrastructure for AI",
-   "u": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+   "t": "Bots have taken over the internet. The data confirms it",
+   "u": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
    "z": "MIT Technology Review",
    "d": "2026-12-16",
    "j": "en"
   },
   {
-   "t": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-   "u": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-   "z": "The Verge",
+   "t": "Modernizing enterprise infrastructure for AI",
+   "u": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+   "z": "MIT Technology Review",
    "d": "2026-12-16",
    "j": "en"
   },
@@ -58,13 +128,6 @@
    "j": "en"
   },
   {
-   "t": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
-   "u": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
-   "z": "The Guardian",
-   "d": "2026-12-16",
-   "j": "en"
-  },
-  {
    "t": "AI może zmienić układ sił w biznesie. W grze jest 12 bln dolarów",
    "u": "https://www.computerworld.pl/article/100056106/ai-moze-zmienic-uklad-sil-w-biznesie-w-grze-jest-12-bln-dolarow.html",
    "z": "Computerworld",
@@ -86,9 +149,9 @@
    "j": "pl"
   },
   {
-   "t": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
-   "u": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
-   "z": "The Guardian",
+   "t": "Why we need a science of selection",
+   "u": "https://www.nature.com/articles/d41586-026-04043-6",
+   "z": "Nature",
    "d": "2026-12-16",
    "j": "en"
   },
@@ -100,17 +163,10 @@
    "j": "en"
   },
   {
-   "t": "Gemini’s computer use is now free on Mac",
-   "u": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-   "z": "The Verge",
-   "d": "2026-12-15",
-   "j": "en"
-  },
-  {
-   "t": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
-   "u": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
-   "z": "The Guardian",
-   "d": "2026-12-15",
+   "t": "Conformational ensemble prediction for multidomain proteins and complexes",
+   "u": "https://www.nature.com/articles/s41586-026-11440-4",
+   "z": "Nature",
+   "d": "2026-12-16",
    "j": "en"
   },
   {
@@ -123,13 +179,6 @@
   {
    "t": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
    "u": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-   "z": "Ars Technica",
-   "d": "2026-12-15",
-   "j": "en"
-  },
-  {
-   "t": "Google announces Lyria 4 music AI with more \"creative control\"",
-   "u": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
    "z": "Ars Technica",
    "d": "2026-12-15",
    "j": "en"
@@ -160,55 +209,6 @@
    "u": "https://www.nature.com/articles/d41586-026-04069-w",
    "z": "Nature",
    "d": "2026-12-15",
-   "j": "en"
-  },
-  {
-   "t": "How I’m using AI to help biologists reinvent discovery",
-   "u": "https://www.nature.com/articles/d41586-026-04040-9",
-   "z": "Nature",
-   "d": "2026-12-15",
-   "j": "en"
-  },
-  {
-   "t": "Is biology AI’s biggest challenge?",
-   "u": "https://www.nature.com/articles/d41586-026-03979-z",
-   "z": "Nature",
-   "d": "2026-12-15",
-   "j": "en"
-  },
-  {
-   "t": "The free Gemini Agent begins rolling out in Gemini app today",
-   "u": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-   "z": "Ars Technica",
-   "d": "2026-12-14",
-   "j": "en"
-  },
-  {
-   "t": "Same Gig, Different Pay: How Algorithmic Wage Experiments Destabilize Nursing",
-   "u": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
-   "z": "AI Now Institute",
-   "d": "2026-12-14",
-   "j": "en"
-  },
-  {
-   "t": "Gry komputerowe uratują świat ;-) Badacze przetestowali sprytny sposób na zamulanie cyberataków prowadzonych z wykorzystaniem AI.",
-   "u": "https://sekurak.pl/gry-komputerowe-uratuja-swiat-badacze-przetestowali-sprytny-sposob-na-zamulanie-cyberatakow-prowadzonych-z-wykorzystaniem-ai/",
-   "z": "Sekurak",
-   "d": "2026-12-13",
-   "j": "pl"
-  },
-  {
-   "t": "AI Now’s Ajeet Singh, Advisor on Health and AI, Testifies Before New York City’s Committee on Health",
-   "u": "https://ainowinstitute.org/news/announcement/ai-nows-ajeet-singh-advisor-on-health-and-ai-testifies-before-new-york-citys-committee-on-health",
-   "z": "AI Now Institute",
-   "d": "2026-12-11",
-   "j": "en"
-  },
-  {
-   "t": "AI shopping is glitchy, messy, and maybe great for business",
-   "u": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-   "z": "The Verge",
-   "d": "2026-12-11",
    "j": "en"
   }
  ],
