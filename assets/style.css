@@ -742,3 +742,4 @@ main .toc.groups, main .toc.filters { margin: 0 0 18px; }
 @media (max-width: 720px) { .pt-zegar { top: 0; } }
 @media print { .pt-zegar { display: none; } }
 .cards.trzy { grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr)); }
+ul.bib.opr li { margin-bottom: 16px; }

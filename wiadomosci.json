@@ -1,6 +1,13 @@
 {
- "aktualizacja": "2026-12-16T11:19Z",
+ "aktualizacja": "2026-12-16T12:38Z",
  "wpisy": [
+  {
+   "t": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+   "u": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+   "z": "Ars Technica",
+   "d": "2026-12-16",
+   "j": "en"
+  },
   {
    "t": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
    "u": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
@@ -44,6 +51,13 @@
    "j": "en"
   },
   {
+   "t": "Beware of creating digital hells: why decent treatment of AI matters for human safety",
+   "u": "https://www.nature.com/articles/d41586-026-04044-5",
+   "z": "Nature",
+   "d": "2026-12-16",
+   "j": "en"
+  },
+  {
    "t": "Gemini’s computer use is now free on Mac",
    "u": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
    "z": "The Verge",
@@ -67,13 +81,6 @@
   {
    "t": "AI is getting smarter — and better at hiding what it’s up to",
    "u": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-   "z": "The Verge",
-   "d": "2026-12-15",
-   "j": "en"
-  },
-  {
-   "t": "Muse AI now has a Windows app",
-   "u": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
    "z": "The Verge",
    "d": "2026-12-15",
    "j": "en"
@@ -142,13 +149,6 @@
    "j": "en"
   },
   {
-   "t": "Mixture of experts enables efficient, effective and interpretable protein representation",
-   "u": "https://www.nature.com/articles/s41592-026-03410-5",
-   "z": "Nature",
-   "d": "2026-12-15",
-   "j": "en"
-  },
-  {
    "t": "We might be easier to clone than we think",
    "u": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
    "z": "MIT Technology Review",
@@ -158,13 +158,6 @@
   {
    "t": "The free Gemini Agent begins rolling out in Gemini app today",
    "u": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-   "z": "Ars Technica",
-   "d": "2026-12-14",
-   "j": "en"
-  },
-  {
-   "t": "AI vultures devour remains of bankrupt companies and feast on employee data",
-   "u": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
    "z": "Ars Technica",
    "d": "2026-12-14",
    "j": "en"
@@ -201,6 +194,13 @@
    "t": "Why dim software factories are the way forward",
    "u": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
    "z": "MIT Technology Review",
+   "d": "2026-12-11",
+   "j": "en"
+  },
+  {
+   "t": "AI shopping is glitchy, messy, and maybe great for business",
+   "u": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+   "z": "The Verge",
    "d": "2026-12-11",
    "j": "en"
   },
