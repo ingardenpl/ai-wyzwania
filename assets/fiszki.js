@@ -39,6 +39,31 @@
   function $(id) { return document.getElementById(id); }
   function isDue(c) { var s = state[c.id]; return !!s && s.due <= Date.now(); }
   function isNew(c) { return !state[c.id]; }
+
+  // plan do testu: nowe karty rozłożone równo na dni, z trzema dniami zapasu na same powtórki
+  var PLAN = "neo-fiszki-plan", ZAPAS = 3, dataTestu = "";
+  try { dataTestu = localStorage.getItem(PLAN) || ""; } catch (e) {}
+  function dzienOd() { var d = new Date(); if (d.getHours() < 4) d.setDate(d.getDate() - 1); d.setHours(4, 0, 0, 0); return d.getTime(); }
+  function dniDoTestu() {
+    if (!/^\d{4}-\d\d-\d\d$/.test(dataTestu)) return null;
+    var p = dataTestu.split("-"), d = new Date(+p[0], p[1] - 1, +p[2]), dz = new Date(); dz.setHours(0, 0, 0, 0);
+    var n = Math.round((d - dz) / DAY);
+    return n >= 0 ? n : null;
+  }
+  function norma() {   // { dni, limit nowych kart na dziś, ile nowych już dziś poznano }; null, gdy planu nie ma
+    var dni = dniDoTestu(); if (dni === null) return null;
+    var od = dzienOd(), dzis = cards.filter(function (c) { var s = state[c.id]; return s && (s.p || (s.h && s.h[0] ? s.h[0][0] : 0)) >= od; }).length;
+    var nowe = cards.filter(isNew).length, limit = Math.ceil((nowe + dzis) / Math.max(1, dni - ZAPAS));
+    return { dni: dni, limit: limit, dzis: dzis, zostalo: Math.max(0, Math.min(nowe, limit - dzis)) };
+  }
+  function pokazPlan() {
+    var n = norma(), o = $("fc-plan-opis"); if (!o) return;
+    $("fc-plan-off").hidden = !dataTestu;
+    if (!n) { o.textContent = dataTestu ? "Ta data już minęła. Ustaw nową, jeśli czeka Cię poprawka." : "Podaj datę testu, a nowe karty rozłożą się równo na pozostałe dni."; return; }
+    var powt = cards.filter(isDue).length;
+    o.textContent = (n.dni === 0 ? "Test jest dziś. " : n.dni === 1 ? "Test jest jutro. " : "Do testu: " + n.dni + " dni. ") +
+      "Na dziś: nowe karty " + n.zostalo + ", powtórki " + powt + "." + (n.zostalo + powt === 0 ? " Plan na dziś wykonany." : "");
+  }
   function pamiec(st, ms) { return Math.pow(PROG, Math.max(0, ms) / DAY / st.s); }
 
   // nowy stan karty po ocenie: q = 0 „Nie pamiętam”, 1 „Trudne”, 2 „Pamiętam”
@@ -56,6 +81,7 @@
       else if (q === 1) { e = Math.max(1.3, e - 0.15); s = Math.max(1, baza * (1 + 0.2 * pelnia)); }
       else { e = Math.min(2.5, e + 0.05); s = Math.max(1, baza * (1 + (e - 1) * pelnia)); }   // karta raz trudna nie zostaje trudna na zawsze
     }
+    var pierwszy = st ? (st.p || (st.h && st.h[0] ? st.h[0][0] : now)) : now;
     s = Math.min(MAX_S, Math.round(s * 100) / 100);
     var due = now + 10 * MIN;
     if (q !== 0) {   // termin przypada na początek dnia (4:00), jak w Anki: karta jest gotowa rano, a nie o godzinie ostatniej oceny
@@ -63,7 +89,7 @@
       d.setHours(4, 0, 0, 0);
       due = d.getTime();
     }
-    return { s: s, e: Math.round(e * 100) / 100, n: n, l: l, last: now, due: due, h: ((st && st.h) || []).concat([[now, s]]).slice(-12) };
+    return { s: s, e: Math.round(e * 100) / 100, n: n, l: l, p: pierwszy, last: now, due: due, h: ((st && st.h) || []).concat([[now, s]]).slice(-12) };
   }
   function odstep(st, now) {
     var ms = st.due - now;
@@ -93,6 +119,7 @@
       " · nowe: " + p.filter(isNew).length +
       " · opanowane: " + p.filter(function (c) { return state[c.id] && state[c.id].s >= OPANOWANA_S; }).length +
       (memOnly ? " · zapis postępów niedostępny w tej przeglądarce" : "");
+    pokazPlan();
   }
   function rebuild() {
     var p = pool(), tryb = selTryb.value, now = Date.now();
@@ -100,7 +127,9 @@
       var powt = p.filter(isDue).sort(function (a, b) {
         return pamiec(state[a.id], now - state[a.id].last) - pamiec(state[b.id], now - state[b.id].last);
       });
-      queue = powt.concat(p.filter(isNew));
+      var nowe = p.filter(isNew), nor = norma();
+      if (nor) nowe = shuffle(nowe).slice(0, nor.zostalo);   // plan do testu: tylko dzisiejsza porcja, z różnych tematów
+      queue = powt.concat(nowe);
     } else if (tryb === "shuffle") queue = shuffle(p.slice());
     else queue = p.slice();
     statystyka();
@@ -280,6 +309,15 @@
   var qm = /[?&]temat=(\d\d)/.exec(location.search);
   if (qm && cards.some(function (c) { return c.m === qm[1]; })) selMod.value = qm[1];
   [selMod, selTyp, selTryb].forEach(function (s) { s.addEventListener("change", rebuild); });
+  $("fc-plan-data").value = dataTestu;
+  if (dataTestu) $("fc-plan").open = true;
+  function ustawPlan(v) {
+    dataTestu = v;
+    try { if (v) localStorage.setItem(PLAN, v); else localStorage.removeItem(PLAN); } catch (e) {}
+    selTryb.value = "due"; rebuild();
+  }
+  $("fc-plan-on").addEventListener("click", function () { if ($("fc-plan-data").value) ustawPlan($("fc-plan-data").value); else $("fc-plan-data").focus(); });
+  $("fc-plan-off").addEventListener("click", function () { $("fc-plan-data").value = ""; ustawPlan(""); $("fc-plan-data").focus(); });
   $("fc-flip").addEventListener("click", flip);
   $("fc-face").addEventListener("click", flip);
   $("fc-no").addEventListener("click", function () { rate(0); });

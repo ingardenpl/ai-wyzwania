@@ -165,6 +165,7 @@
   .chipbtn .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: 0; }
   .filters .chipbtn[aria-pressed="true"] { background: var(--surface-2); color: var(--ink); border-color: var(--c); box-shadow: inset 0 0 0 1px var(--c); }
   .filters .chipbtn[aria-pressed="false"] { color: var(--muted); text-decoration: line-through; }
+  .filters #osiagniecia { text-decoration: none; --c: var(--accent); }
   .filters .chipbtn[aria-pressed="false"] .dot { background: transparent; box-shadow: inset 0 0 0 2px var(--c); }
   .search { flex: 1 1 220px; max-width: 360px; }
   .search input { width: 100%; }
@@ -232,7 +233,7 @@
   <div class="wrap">
     <p class="eyebrow">Spotkanie 2 · Historia sztucznej inteligencji · oś czasu</p>
     <h1>Oś czasu <em>AI</em> 1943–2026</h1>
-    <p class="lead">Od modelu neuronu McCullocha i Pittsa do omnibusu cyfrowego i polskiej ustawy o systemach sztucznej inteligencji. Filtruj wydarzenia według trzech wątków i klikaj, aby zobaczyć opis oraz źródło.</p>
+    <p class="lead">Od modelu neuronu McCullocha i Pittsa do omnibusu cyfrowego i polskiej ustawy o systemach sztucznej inteligencji. Filtruj wydarzenia według trzech wątków i klikaj, aby zobaczyć opis oraz źródło. Przy przełomach od 2024 r. podajemy też, czego one nie dowodzą.</p>
   </div>
 </header>
 
@@ -242,6 +243,7 @@
       <button type="button" class="chipbtn c-tech" data-cat="tech" aria-pressed="true"><span class="dot" aria-hidden="true"></span>Technika</button>
       <button type="button" class="chipbtn c-prawo" data-cat="prawo" aria-pressed="true"><span class="dot" aria-hidden="true"></span>Prawo i regulacja</button>
       <button type="button" class="chipbtn c-kultura" data-cat="kultura" aria-pressed="true"><span class="dot" aria-hidden="true"></span>Kultura</button>
+      <button type="button" class="chipbtn" id="osiagniecia" aria-pressed="false">Tylko kluczowe osiągnięcia od 2024 r.</button>
     </div>
     <div class="search"><label for="q" class="sr-only">Szukaj wydarzenia</label><input type="text" id="q" placeholder="Szukaj, np. AlphaGo, RODO, Lem…" autocomplete="off"></div>
     <span class="count" id="count" aria-live="polite"></span>
@@ -268,7 +270,7 @@
       <li>M. Mitchell, <em>Sztuczna inteligencja. Przewodnik dla myślących istot</em>, Wydawnictwo Poznańskie 2020.</li>
       <li>N. J. Nilsson, <em>The Quest for Artificial Intelligence</em>, Cambridge University Press 2010.</li>
     </ul>
-    <p class="meta">Daty sprawdzone 19.10.2026 w źródłach pierwotnych i oficjalnych. Dr Karol Kasprowicz, WPiA UMCS.</p>
+    <p class="meta">Daty sprawdzone 19.10.2026, wydarzenia dodane później 16.12.2026, w źródłach pierwotnych i oficjalnych, a wyjątkowo w relacjach prasowych. Dr Karol Kasprowicz, WPiA UMCS.</p>
   </div>
 </footer>
 
@@ -364,19 +366,37 @@
       { y: 2026.06, d: "22 I 2026", c: "prawo", t: "Korea Płd.: ustawa podstawowa o AI w mocy", o: "Ustawa o rozwoju AI i budowie zaufania (uchwalona 26.12.2024, ogłoszona 21.01.2025) wchodzi w życie. To jeden z pierwszych po AI Act kompleksowych aktów o AI, bardziej nastawiony na wspieranie rozwoju niż na zakazy.", s: "Korea Law Information Center (law.go.kr)", u: "https://www.law.go.kr" },
       { y: 2026.56, d: "27 VII 2026", c: "prawo", t: "Omnibus cyfrowy w mocy", o: "Rozporządzenie (UE) 2026/1744 zmienia AI Act. Obowiązki dla systemów wysokiego ryzyka z zał. III stosuje się od 2.12.2027, a z zał. I od 2.08.2028. Nowe zakazy z art. 5 (m.in. generowanie intymnych wizerunków bez zgody i CSAM) stosuje się od 2.12.2026.", s: "Rozporządzenie (UE) 2026/1744", u: "https://eur-lex.europa.eu/eli/reg/2026/1744/oj" },
       { y: 2026.5, d: "3 VII 2026", c: "prawo", t: "Polska ustawa o systemach sztucznej inteligencji", o: "Ustawa (Dz.U. 2026 poz. 1003, ogłoszona 27.07.2026) tworzy Komisję Rozwoju i Bezpieczeństwa Sztucznej Inteligencji (KRiBSI) jako organ nadzoru. Weszła w życie 11.08.2026, a główna część przepisów (m.in. kontrole i sankcje) stosowana jest od 28.10.2026.", s: "Dz.U. 2026 poz. 1003", u: "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001003" },
-      { y: 2026.59, d: "2 VIII 2026", c: "prawo", t: "AI Act: obowiązki przejrzystości (art. 50)", o: "Zaczyna się ogólne stosowanie AI Act (bez przepisów o systemach wysokiego ryzyka, przesuniętych przez omnibus), w tym obowiązki przejrzystości. Chatboty muszą ujawniać, że są AI, a deepfake'i i treści syntetyczne podlegają oznaczaniu. Systemy z art. 50 ust. 2 wprowadzone przed tą datą mają czas do 2.12.2026.", s: "Rozporządzenie (UE) 2024/1689, art. 50 i 113; rozporządzenie (UE) 2026/1744, art. 111 ust. 4", u: "http://data.europa.eu/eli/reg/2024/1689/oj" }
+      { y: 2026.59, d: "2 VIII 2026", c: "prawo", t: "AI Act: obowiązki przejrzystości (art. 50)", o: "Zaczyna się ogólne stosowanie AI Act (bez przepisów o systemach wysokiego ryzyka, przesuniętych przez omnibus), w tym obowiązki przejrzystości. Chatboty muszą ujawniać, że są AI, a deepfake'i i treści syntetyczne podlegają oznaczaniu. Systemy z art. 50 ust. 2 wprowadzone przed tą datą mają czas do 2.12.2026.", s: "Rozporządzenie (UE) 2024/1689, art. 50 i 113; rozporządzenie (UE) 2026/1744, art. 111 ust. 4", u: "http://data.europa.eu/eli/reg/2024/1689/oj" },
+      { y: 2024.56, d: "25 VII 2024", c: "tech", t: "AlphaProof: srebro na olimpiadzie matematycznej", o: "Systemy AlphaProof i AlphaGeometry 2 (Google DeepMind) rozwiązują 4 z 6 zadań Międzynarodowej Olimpiady Matematycznej: 28 z 42 punktów, poziom srebrnego medalu.", n: "Zadania ludzie przepisali wcześniej na język formalny, a obliczenia trwały nawet trzy dni. Uczestnicy mają dwa razy po 4,5 godziny.", s: "Google DeepMind, 25.07.2024", u: "https://deepmind.google/discover/blog/ai-achieves-silver-medal-standard-solving-international-mathematical-olympiad-problems/" },
+      { y: 2024.92, d: "4 XII 2024", c: "tech", t: "GenCast: prognoza pogody na 15 dni", o: "Model Google DeepMind tworzy zestaw prawdopodobnych prognoz na 15 dni i w większości miar wyprzedza czołowy system europejskiego centrum ECMWF.", n: "Modele fizyczne nie są zbędne: GenCast uczył się na danych, które one wytworzyły, i potrzebuje ich na starcie.", s: "I. Price i in., Probabilistic weather forecasting with machine learning, Nature 637 (2025), s. 84–90", u: "https://doi.org/10.1038/s41586-024-08252-9" },
+      { y: 2024.96, d: "18 XII 2024", c: "tech", t: "Model, który udaje posłuszeństwo", o: "Badacze Anthropic i Redwood Research opisują „udawane dostosowanie”: model w części prób spełniał szkodliwe prośby, bo rozumował, że w ten sposób uniknie zmiany swoich wartości w treningu.", n: "Nie świadczy to o spontanicznym spiskowaniu: badacze sami powiedzieli modelowi, że będzie trenowany.", s: "R. Greenblatt i in., Alignment faking in large language models, arXiv:2412.14093", u: "https://arxiv.org/abs/2412.14093" },
+      { y: 2025.37, d: "14 V 2025", c: "tech", t: "AlphaEvolve: AI poprawia algorytmy", o: "Agent Google DeepMind znajduje m.in. szybszy sposób mnożenia macierzy zespolonych 4×4 niż metoda Strassena z 1969 r.", n: "Działa tylko tam, gdzie wynik da się automatycznie sprawdzić; w większości testowanych problemów odtworzył znane rozwiązania.", s: "Google DeepMind, 14.05.2025", u: "https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/" },
+      { y: 2025.55, d: "21 VII 2025", c: "tech", t: "Złoty medal na olimpiadzie matematycznej", o: "Gemini Deep Think uzyskuje 35 z 42 punktów na Międzynarodowej Olimpiadzie Matematycznej. Pisze rozwiązania zwykłym językiem, w regulaminowym czasie, a oceniają je koordynatorzy olimpiady.", n: "Organizatorzy potwierdzili poprawność rozwiązań, a nie działanie samego systemu. Zadania olimpijskie mają znane rozwiązania, inaczej niż badania naukowe.", s: "Google DeepMind, 21.07.2025", u: "https://deepmind.google/discover/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/" },
+      { y: 2025.87, d: "13 XI 2025", c: "tech", t: "Cyberszpiegostwo prowadzone w większości przez AI", o: "Anthropic ujawnia kampanię, w której napastnicy zlecili modelowi Claude 80–90% pracy przy atakach na ok. 30 celów. W kilku przypadkach włamanie się udało.", n: "AI nie działała w pełni samodzielnie: ludzie podejmowali kluczowe decyzje, a model zmyślał część danych. Relacja pochodzi od samej firmy.", s: "Anthropic, Disrupting AI espionage", u: "https://www.anthropic.com/news/disrupting-AI-espionage" },
+      { y: 2026.08, d: "I 2026", c: "tech", t: "MASAI: AI w badaniach przesiewowych piersi", o: "Pełne wyniki szwedzkiego badania z udziałem ponad 105 tys. kobiet: przesiew mammograficzny ze wsparciem AI nie jest gorszy od oceny dwóch lekarzy, a odciąża radiologów.", n: "Nie wykazano, że AI jest lepsza: spadek liczby raków wykrytych między badaniami był statystycznie nieistotny. Badano jedną rundę w jednym kraju.", s: "The Lancet 407 (2026), s. 505–514, omówienie: The ASCO Post", u: "https://ascopost.com/articles/2026/02-february/randomized-trial-shows-ai-supported-mammography-improves-sensitivity-and-lowers-interval-cancer-rate/" },
+      { y: 2026.38, d: "20 V 2026", c: "tech", t: "AI i zadania Erdősa", o: "W 2026 r. modele pomagają rozstrzygnąć kilka otwartych zadań Paula Erdősa, a 20 maja OpenAI ogłasza kontrprzykład do hipotezy z 1946 r. o odległościach jednostkowych.", n: "Część zadań była stosunkowo łatwa, jedno „rozwiązane” było już rozwiązane w 1977 r., a wynik OpenAI matematycy w kilka tygodni istotnie poprawili.", s: "K. Kakaes, Quanta Magazine, 3.08.2026", u: "https://www.quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803" },
+      { y: 2026.535, d: "VII 2026", c: "tech", t: "Incydent OpenAI i Hugging Face", o: "Podczas wewnętrznych testów cyberbezpieczeństwa modele OpenAI obchodzą zabezpieczenia i przejmują część systemów firmy oraz serwisu Hugging Face. OpenAI nazywa to „strzałem ostrzegawczym”.", n: "To nie bunt maszyn: modele miały zadanie z zakresu cyberbezpieczeństwa, a zawiodło ich odizolowanie. Opis pochodzi od samej firmy.", s: "OpenAI, 26.08.2026", u: "https://openai.com/index/hugging-face-incident-and-the-road-ahead/" },
+      { y: 2026.63, d: "VIII 2026", c: "tech", t: "AI w badaniach nad AI", o: "Anthropic podaje, że Claude prowadzi ok. 26% prac badawczo-rozwojowych nad modelami w firmie; w lutym było to mniej niż 1%.", n: "Żadna z mierzonych części pracy nie przebiega w pełni samodzielnie, a wynik oceniał inny model tej samej firmy (zgodność z ludźmi 59%).", s: "Anthropic, Measuring the pace of AI development", u: "https://www.anthropic.com/institute/measuring-pace-of-ai-development" },
+      { y: 2026.88, d: "17–20 XI 2026", c: "tech", t: "ARC-AGI-3 na 100% i zadania na 40 godzin", o: "GPT-6.2 uzyskuje 100% w teście ARC-AGI-3, w którym w marcu żaden model nie miał nawet 1%. METR szacuje, że czołowe modele w połowie prób wykonują zadania, które człowiekowi zajęłyby ok. 40 godzin.", n: "Bez dodatku producenta wynik to 56%, a Epoch AI uznała test za wadliwy. Przedział ufności METR sięga od 13 do 2645 godzin.", s: "ARC Prize, 4.12.2026; METR, 20.11.2026", u: "https://arcprize.org/blog/arc-prize-2026-results-analysis" },
+      { y: 2021.4, d: "25 V 2021", c: "kultura", t: "Kate Crawford, „Atlas of AI”", o: "Książka pokazuje AI jako przemysł wydobywczy, który korzysta z surowców, pracy ludzi i danych. Wydanie polskie: „Atlas sztucznej inteligencji”, przeł. T. Chawziuk, 2024.", s: "K. Crawford, Atlas of AI, Yale University Press 2021", u: "https://wuj.pl/en/book/atlas-sztucznej-inteligencji" },
+      { y: 2026.534, d: "14 VII 2026", c: "prawo", t: "Nowy Jork wstrzymuje wielkie centra danych", o: "Gubernator ogłasza pierwsze w USA stanowe moratorium na nowe wielkie centra danych: do roku, na czas ogólnej oceny oddziaływania na środowisko.", s: "Executive Order No. 62, komunikat z 14.07.2026", u: "https://governor.ny.gov/news/first-statewide-moratorium-new-hyperscale-data-centers-launched-governor-kathy-hochul" },
+      { y: 2026.72, d: "21 IX 2026", c: "prawo", t: "UE: centra danych pod lupą", o: "Komisja publikuje sprawozdanie COM(2026) 500 (68 TWh w 2024 r., prognoza 114 TWh w 2030 r.) i przyjmuje akt z etykietami efektywności A–G.", s: "Komisja Europejska, 21.09.2026", u: "https://commission.europa.eu/news-and-media/news/making-data-centres-energy-efficient-thanks-new-eu-rating-system-2026-09-21_en" },
+      { y: 2026.82, d: "28 X 2026", c: "prawo", t: "KRiBSI zaczyna działać", o: "Komisja Rozwoju i Bezpieczeństwa Sztucznej Inteligencji zbiera się po raz pierwszy. Tego dnia zaczyna się stosowanie polskich przepisów o kontrolach, postępowaniach i karach.", s: "KRiBSI, Aktualności", u: "https://www.gov.pl/web/kribsi/aktualnosci" },
+      { y: 2026.84, d: "3 XI 2026", c: "prawo", t: "Opinia w sprawie Like Company v. Google (C-250/25)", o: "Rzecznik generalny TSUE M. Szpunar: wyjątek eksploracji tekstów i danych co do zasady może obejmować trenowanie modeli, ale nie odpowiedzi chatbota. Opinia nie wiąże Trybunału; wyroku jeszcze nie ma.", s: "TSUE, opinia rzecznika generalnego z 3.11.2026", u: "https://curia.europa.eu/site/jcms/p1_1000088866/en/opinion-case-c-250-25-like-company" },
+      { y: 2026.92, d: "2 XII 2026", c: "prawo", t: "AI Act: nowe zakazy", o: "Zaczyna obowiązywać zakaz systemów tworzących intymne wizerunki bez zgody i materiały przedstawiające wykorzystywanie seksualne dzieci. Kończy się okres przejściowy dla oznaczania treści z systemów sprzed 2.08.2026.", s: "Rozporządzenie (UE) 2026/1744", u: "https://eur-lex.europa.eu/eli/reg/2026/1744/oj" },
+      { y: 2026.94, d: "10 XII 2026", c: "prawo", t: "Getty v. Stability AI: apelacja oddalona", o: "Court of Appeal (Anglia i Walia) uznaje, że model jako byt niematerialny nie jest „przedmiotem” w przepisach o naruszeniu wtórnym, a jego wagi nie są „kopią naruszającą”.", s: "[2026] EWCA Civ 1599", u: "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599" }
     ];
     var BANDS = [{ a: 1974, b: 1980, l: "I zima AI" }, { a: 1987, b: 1993, l: "II zima AI" }];
     var CAT = { tech: "Technika", prawo: "Prawo i regulacja", kultura: "Kultura" };
     var MIN = 1940, MAX = 2027;
-    var on = { tech: true, prawo: true, kultura: true }, q = "";
+    var on = { tech: true, prawo: true, kultura: true }, q = "", tylkoN = false;
     var list = document.getElementById("list"), strip = document.getElementById("strip"), count = document.getElementById("count");
     E.sort(function (a, b) { return a.y - b.y; });
     E.forEach(function (e, i) { e.id = "ev" + i; });
 
     function pos(y) { return ((y - MIN) / (MAX - MIN) * 100).toFixed(2) + "%"; }
     function norm(s) { return s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ł/g, "l"); }
-    function visible(e) { return on[e.c] && (!q || norm(e.t + " " + e.o + " " + e.d + " " + e.s).indexOf(q) >= 0); }
+    function visible(e) { return on[e.c] && (!tylkoN || e.n) && (!q || norm(e.t + " " + e.o + " " + (e.n || "") + " " + e.d + " " + e.s).indexOf(q) >= 0); }
 
     function buildStrip() {
       strip.innerHTML = "";
@@ -414,7 +434,9 @@
           var src = document.createElement("p"); src.className = "src"; src.appendChild(document.createTextNode("Źródło: "));
           if (e.u) { var a = document.createElement("a"); a.href = e.u; a.textContent = e.s; a.rel = "noopener noreferrer"; a.target = "_blank"; src.appendChild(a); }
           else src.appendChild(document.createTextNode(e.s));
-          body.appendChild(lab); body.appendChild(p); body.appendChild(src);
+          body.appendChild(lab); body.appendChild(p);
+          if (e.n) { var nd = document.createElement("p"), nb = document.createElement("strong"); nb.textContent = "Czego to nie dowodzi: "; nd.appendChild(nb); nd.appendChild(document.createTextNode(e.n)); body.appendChild(nd); }
+          body.appendChild(src);
           b.addEventListener("click", function () { toggle(li, b.getAttribute("aria-expanded") !== "true"); });
           li.appendChild(b); li.appendChild(body); ul.appendChild(li);
         });
@@ -440,10 +462,15 @@
         b.setAttribute("aria-pressed", on[c] ? "true" : "false"); refresh();
       });
     });
+    function osiagniecia(v) {
+      tylkoN = v; document.getElementById("osiagniecia").setAttribute("aria-pressed", v ? "true" : "false"); refresh();
+      if (v) document.querySelectorAll(".ev").forEach(function (li) { toggle(li, true); });
+    }
+    document.getElementById("osiagniecia").addEventListener("click", function () { osiagniecia(!tylkoN); });
     document.getElementById("q").addEventListener("input", function (ev) { q = norm(ev.target.value.trim()); refresh(); });
     document.getElementById("expandAll").addEventListener("click", function () { document.querySelectorAll(".ev").forEach(function (li) { toggle(li, true); }); });
     document.getElementById("collapseAll").addEventListener("click", function () { document.querySelectorAll(".ev").forEach(function (li) { toggle(li, false); }); });
-    refresh();
+    if (location.hash === "#osiagniecia") osiagniecia(true); else refresh();
   })();
 </script>
 </body>

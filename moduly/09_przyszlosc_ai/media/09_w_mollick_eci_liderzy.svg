@@ -1,56 +1,61 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-labelledby="t d">
-<title id="t">Kolejni liderzy rankingu zdolności modeli AI</title><desc id="d"> 14.03.2023: GPT-4 (OpenAI), ECI 125,7; 20.06.2024: Claude 3.5 Sonnet (Anthropic), ECI 130,0; 17.12.2024: o1 (OpenAI), ECI 141,8; 16.04.2025: o3 (OpenAI), ECI 146,9; 07.08.2025: GPT-5 (OpenAI), ECI 150,0; 18.11.2025: Gemini 3 Pro (Google), ECI 153,2; 05.03.2026: GPT-5.4 Pro (OpenAI), ECI 159,8; 03.09.2026: GPT-6 Astra (OpenAI), ECI 169,1</desc>
+<title id="t">Kolejni liderzy rankingu zdolności modeli AI</title><desc id="d"> 14.03.2023: GPT-4 (OpenAI), ECI 121,6; 20.06.2024: Claude 3.5 Sonnet (Anthropic), ECI 130,0; 17.12.2024: o1 (OpenAI), ECI 141,2; 16.04.2025: o3 (OpenAI), ECI 147,1; 07.08.2025: GPT-5 (OpenAI), ECI 150,0; 18.11.2025: Gemini 3 Pro (Google), ECI 152,9; 05.03.2026: GPT-5.4 Pro (OpenAI), ECI 160,2; 09.11.2026: Claude Fable 5.2 (Anthropic), ECI 172,3; 11.12.2026: GPT-6.3 Astra (OpenAI), ECI 174,9</desc>
 <path d="M0 0 H942 L960 18 V540 H18 L0 522 Z" fill="#07080f"/>
 <path d="M0 0 H942 L960 18" fill="none" stroke="#fcee0a" stroke-width="3"/>
 <rect x="0" y="0" width="6" height="64" fill="#fcee0a"/>
 <text x="28.0" y="42.0" font-family="'Chakra Petch','Bahnschrift','Segoe UI','Arial Narrow',Arial,sans-serif" font-size="27" font-weight="700" fill="#e7e9f2" text-anchor="start" >Kolejni liderzy rankingu zdolności modeli AI</text>
-<text x="28.0" y="70.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="15.9" font-weight="400" fill="#9095ad" text-anchor="start" >Najwyższy wynik w Epoch Capabilities Index (ECI) w danym dniu, od GPT-4 do października 2026 (stan na 31.10.2026)</text>
+<text x="28.0" y="70.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="16" font-weight="400" fill="#9095ad" text-anchor="start" >Najwyższy wynik w Epoch Capabilities Index (ECI) w danym dniu, od GPT-4 do grudnia 2026 (stan na 16.12.2026)</text>
 <line x1="40" x2="920" y1="300" y2="300" stroke="#00f0ff" stroke-width="3"/>
-<line x1="253.9" x2="253.9" y1="292" y2="308" stroke="#9095ad"/>
-<text x="253.9" y="328.0" font-family="'IBM Plex Mono','Cascadia Mono',Consolas,'Courier New',monospace" font-size="14" font-weight="400" fill="#9095ad" text-anchor="middle" >2024</text>
-<line x1="496.2" x2="496.2" y1="292" y2="308" stroke="#9095ad"/>
-<text x="496.2" y="328.0" font-family="'IBM Plex Mono','Cascadia Mono',Consolas,'Courier New',monospace" font-size="14" font-weight="400" fill="#9095ad" text-anchor="middle" >2025</text>
-<line x1="737.8" x2="737.8" y1="292" y2="308" stroke="#9095ad"/>
-<text x="737.8" y="328.0" font-family="'IBM Plex Mono','Cascadia Mono',Consolas,'Courier New',monospace" font-size="14" font-weight="400" fill="#9095ad" text-anchor="middle" >2026</text>
+<line x1="239.9" x2="239.9" y1="292" y2="308" stroke="#9095ad"/>
+<text x="239.9" y="328.0" font-family="'IBM Plex Mono','Cascadia Mono',Consolas,'Courier New',monospace" font-size="14" font-weight="400" fill="#9095ad" text-anchor="middle" >2024</text>
+<line x1="464.6" x2="464.6" y1="292" y2="308" stroke="#9095ad"/>
+<text x="464.6" y="328.0" font-family="'IBM Plex Mono','Cascadia Mono',Consolas,'Courier New',monospace" font-size="14" font-weight="400" fill="#9095ad" text-anchor="middle" >2025</text>
+<line x1="688.8" x2="688.8" y1="292" y2="308" stroke="#9095ad"/>
+<text x="688.8" y="328.0" font-family="'IBM Plex Mono','Cascadia Mono',Consolas,'Courier New',monospace" font-size="14" font-weight="400" fill="#9095ad" text-anchor="middle" >2026</text>
 <line x1="60.0" x2="60.0" y1="300" y2="270.0" stroke="#00f0ff" stroke-opacity="0.6"/>
 <circle cx="60.0" cy="300" r="7" fill="#00f0ff" stroke="#07080f" stroke-width="2"/>
 <text x="60.0" y="254.0" font-family="'Chakra Petch','Bahnschrift','Segoe UI','Arial Narrow',Arial,sans-serif" font-size="15" font-weight="700" fill="#00f0ff" text-anchor="start" >14.03.2023</text>
 <text x="60.0" y="272.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="start" >GPT-4 (OpenAI), ECI</text>
-<text x="60.0" y="288.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="start" >125,7</text>
-<line x1="367.1" x2="367.1" y1="300" y2="338.0" stroke="#ffb347" stroke-opacity="0.6"/>
-<circle cx="367.1" cy="300" r="7" fill="#ffb347" stroke="#07080f" stroke-width="2"/>
-<text x="367.1" y="354.0" font-family="'Chakra Petch','Bahnschrift','Segoe UI','Arial Narrow',Arial,sans-serif" font-size="15" font-weight="700" fill="#ffb347" text-anchor="middle" >20.06.2024</text>
-<text x="367.1" y="372.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="middle" >Claude 3.5 Sonnet</text>
-<text x="367.1" y="388.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="middle" >(Anthropic), ECI 130,0</text>
-<line x1="486.3" x2="486.3" y1="300" y2="196.0" stroke="#00f0ff" stroke-opacity="0.6"/>
-<circle cx="486.3" cy="300" r="7" fill="#00f0ff" stroke="#07080f" stroke-width="2"/>
-<text x="486.3" y="180.0" font-family="'Chakra Petch','Bahnschrift','Segoe UI','Arial Narrow',Arial,sans-serif" font-size="15" font-weight="700" fill="#00f0ff" text-anchor="middle" >17.12.2024</text>
-<text x="486.3" y="198.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="middle" >o1 (OpenAI), ECI 141,8</text>
-<line x1="565.7" x2="565.7" y1="300" y2="412.0" stroke="#00f0ff" stroke-opacity="0.6"/>
-<circle cx="565.7" cy="300" r="7" fill="#00f0ff" stroke="#07080f" stroke-width="2"/>
-<text x="565.7" y="428.0" font-family="'Chakra Petch','Bahnschrift','Segoe UI','Arial Narrow',Arial,sans-serif" font-size="15" font-weight="700" fill="#00f0ff" text-anchor="middle" >16.04.2025</text>
-<text x="565.7" y="446.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="middle" >o3 (OpenAI), ECI 146,9</text>
-<line x1="640.5" x2="640.5" y1="300" y2="270.0" stroke="#00f0ff" stroke-opacity="0.6"/>
-<circle cx="640.5" cy="300" r="7" fill="#00f0ff" stroke="#07080f" stroke-width="2"/>
-<text x="640.5" y="254.0" font-family="'Chakra Petch','Bahnschrift','Segoe UI','Arial Narrow',Arial,sans-serif" font-size="15" font-weight="700" fill="#00f0ff" text-anchor="middle" >07.08.2025</text>
-<text x="640.5" y="272.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="middle" >GPT-5 (OpenAI), ECI</text>
-<text x="640.5" y="288.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="middle" >150,0</text>
-<line x1="708.7" x2="708.7" y1="300" y2="338.0" stroke="#39ff88" stroke-opacity="0.6"/>
-<circle cx="708.7" cy="300" r="7" fill="#39ff88" stroke="#07080f" stroke-width="2"/>
-<text x="708.7" y="354.0" font-family="'Chakra Petch','Bahnschrift','Segoe UI','Arial Narrow',Arial,sans-serif" font-size="15" font-weight="700" fill="#39ff88" text-anchor="middle" >18.11.2025</text>
-<text x="708.7" y="372.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="middle" >Gemini 3 Pro (Google),</text>
-<text x="708.7" y="388.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="middle" >ECI 153,2</text>
-<line x1="779.5" x2="779.5" y1="300" y2="196.0" stroke="#00f0ff" stroke-opacity="0.6"/>
-<circle cx="779.5" cy="300" r="7" fill="#00f0ff" stroke="#07080f" stroke-width="2"/>
-<text x="779.5" y="180.0" font-family="'Chakra Petch','Bahnschrift','Segoe UI','Arial Narrow',Arial,sans-serif" font-size="15" font-weight="700" fill="#00f0ff" text-anchor="middle" >05.03.2026</text>
-<text x="779.5" y="198.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="middle" >GPT-5.4 Pro (OpenAI),</text>
-<text x="779.5" y="214.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="middle" >ECI 159,8</text>
-<line x1="900.0" x2="900.0" y1="300" y2="412.0" stroke="#00f0ff" stroke-opacity="0.6"/>
+<text x="60.0" y="288.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="start" >121,6</text>
+<line x1="344.9" x2="344.9" y1="300" y2="338.0" stroke="#ffb347" stroke-opacity="0.6"/>
+<circle cx="344.9" cy="300" r="7" fill="#ffb347" stroke="#07080f" stroke-width="2"/>
+<text x="344.9" y="354.0" font-family="'Chakra Petch','Bahnschrift','Segoe UI','Arial Narrow',Arial,sans-serif" font-size="15" font-weight="700" fill="#ffb347" text-anchor="middle" >20.06.2024</text>
+<text x="344.9" y="372.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="middle" >Claude 3.5 Sonnet</text>
+<text x="344.9" y="388.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="middle" >(Anthropic), ECI 130,0</text>
+<line x1="455.4" x2="455.4" y1="300" y2="196.0" stroke="#00f0ff" stroke-opacity="0.6"/>
+<circle cx="455.4" cy="300" r="7" fill="#00f0ff" stroke="#07080f" stroke-width="2"/>
+<text x="455.4" y="180.0" font-family="'Chakra Petch','Bahnschrift','Segoe UI','Arial Narrow',Arial,sans-serif" font-size="15" font-weight="700" fill="#00f0ff" text-anchor="middle" >17.12.2024</text>
+<text x="455.4" y="198.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="middle" >o1 (OpenAI), ECI 141,2</text>
+<line x1="529.1" x2="529.1" y1="300" y2="412.0" stroke="#00f0ff" stroke-opacity="0.6"/>
+<circle cx="529.1" cy="300" r="7" fill="#00f0ff" stroke="#07080f" stroke-width="2"/>
+<text x="529.1" y="428.0" font-family="'Chakra Petch','Bahnschrift','Segoe UI','Arial Narrow',Arial,sans-serif" font-size="15" font-weight="700" fill="#00f0ff" text-anchor="middle" >16.04.2025</text>
+<text x="529.1" y="446.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="middle" >o3 (OpenAI), ECI 147,1</text>
+<line x1="598.5" x2="598.5" y1="300" y2="270.0" stroke="#00f0ff" stroke-opacity="0.6"/>
+<circle cx="598.5" cy="300" r="7" fill="#00f0ff" stroke="#07080f" stroke-width="2"/>
+<text x="598.5" y="254.0" font-family="'Chakra Petch','Bahnschrift','Segoe UI','Arial Narrow',Arial,sans-serif" font-size="15" font-weight="700" fill="#00f0ff" text-anchor="middle" >07.08.2025</text>
+<text x="598.5" y="272.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="middle" >GPT-5 (OpenAI), ECI</text>
+<text x="598.5" y="288.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="middle" >150,0</text>
+<line x1="661.8" x2="661.8" y1="300" y2="338.0" stroke="#39ff88" stroke-opacity="0.6"/>
+<circle cx="661.8" cy="300" r="7" fill="#39ff88" stroke="#07080f" stroke-width="2"/>
+<text x="661.8" y="354.0" font-family="'Chakra Petch','Bahnschrift','Segoe UI','Arial Narrow',Arial,sans-serif" font-size="15" font-weight="700" fill="#39ff88" text-anchor="middle" >18.11.2025</text>
+<text x="661.8" y="372.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="middle" >Gemini 3 Pro (Google),</text>
+<text x="661.8" y="388.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="middle" >ECI 152,9</text>
+<line x1="727.5" x2="727.5" y1="300" y2="196.0" stroke="#00f0ff" stroke-opacity="0.6"/>
+<circle cx="727.5" cy="300" r="7" fill="#00f0ff" stroke="#07080f" stroke-width="2"/>
+<text x="727.5" y="180.0" font-family="'Chakra Petch','Bahnschrift','Segoe UI','Arial Narrow',Arial,sans-serif" font-size="15" font-weight="700" fill="#00f0ff" text-anchor="middle" >05.03.2026</text>
+<text x="727.5" y="198.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="middle" >GPT-5.4 Pro (OpenAI),</text>
+<text x="727.5" y="214.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="middle" >ECI 160,2</text>
+<line x1="880.4" x2="880.4" y1="300" y2="412.0" stroke="#ffb347" stroke-opacity="0.6"/>
+<circle cx="880.4" cy="300" r="7" fill="#ffb347" stroke="#07080f" stroke-width="2"/>
+<text x="880.4" y="428.0" font-family="'Chakra Petch','Bahnschrift','Segoe UI','Arial Narrow',Arial,sans-serif" font-size="15" font-weight="700" fill="#ffb347" text-anchor="end" >09.11.2026</text>
+<text x="880.4" y="446.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="end" >Claude Fable 5.2</text>
+<text x="880.4" y="462.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="end" >(Anthropic), ECI 172,3</text>
+<line x1="900.0" x2="900.0" y1="300" y2="270.0" stroke="#00f0ff" stroke-opacity="0.6"/>
 <circle cx="900.0" cy="300" r="7" fill="#00f0ff" stroke="#07080f" stroke-width="2"/>
-<text x="900.0" y="428.0" font-family="'Chakra Petch','Bahnschrift','Segoe UI','Arial Narrow',Arial,sans-serif" font-size="15" font-weight="700" fill="#00f0ff" text-anchor="end" >03.09.2026</text>
-<text x="900.0" y="446.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="end" >GPT-6 Astra (OpenAI),</text>
-<text x="900.0" y="462.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="end" >ECI 169,1</text>
-<text x="28.0" y="507.0" font-family="'IBM Plex Mono','Cascadia Mono',Consolas,'Courier New',monospace" font-size="12" font-weight="400" fill="#9095ad" text-anchor="start" >Źródło: Epoch AI, Epoch Capabilities Index, eci_scores.csv (pobrano 31 X 2026, CC-BY); wpis E. Mollicka, One</text>
+<text x="900.0" y="254.0" font-family="'Chakra Petch','Bahnschrift','Segoe UI','Arial Narrow',Arial,sans-serif" font-size="15" font-weight="700" fill="#00f0ff" text-anchor="end" >11.12.2026</text>
+<text x="900.0" y="272.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="end" >GPT-6.3 Astra (OpenAI),</text>
+<text x="900.0" y="288.0" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#c2c6d8" text-anchor="end" >ECI 174,9</text>
+<text x="28.0" y="507.0" font-family="'IBM Plex Mono','Cascadia Mono',Consolas,'Courier New',monospace" font-size="12" font-weight="400" fill="#9095ad" text-anchor="start" >Źródło: Epoch AI, Epoch Capabilities Index, eci_scores.csv (pobrano 16 XII 2026, CC-BY); wpis E. Mollicka, One</text>
 <text x="28.0" y="522.0" font-family="'IBM Plex Mono','Cascadia Mono',Consolas,'Courier New',monospace" font-size="12" font-weight="400" fill="#9095ad" text-anchor="start" >Useful Thing (20 X 2026)</text>
 <text x="934.0" y="522.0" font-family="'Chakra Petch','Bahnschrift','Segoe UI','Arial Narrow',Arial,sans-serif" font-size="11" font-weight="700" fill="#3a3f55" text-anchor="end" >NEO-LUBLIN 2049</text>
 </svg>

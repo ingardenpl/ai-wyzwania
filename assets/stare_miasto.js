@@ -2,7 +2,7 @@
    Plan jest schematyczny, nie w skali. Inspektor chodzi z latarnią po ulicach i placach,
    odwiedza stacje (fakty o miejscu + pytanie z kursu), a w Trybunale czeka Archiwum (kod z zajęć).
    Wejście: wszystkie dzielnice zaliczone (quiz po terminie spotkania), kod z ostatniego spotkania
-   albo strona przebudowana od 22.01.2027. Postęp zapisuje się tylko w tej przeglądarce.
+   albo strona przebudowana od 29.01.2027. Postęp zapisuje się tylko w tej przeglądarce.
    Dołączany przez miasto.js na stronie podziemia.html. */
 (function () {
   "use strict";
@@ -90,7 +90,7 @@
     var g = el("div", "sm-gate");
     var n = P.zaliczone().length;
     g.appendChild(el("p", null, "Schody kończą się kratą. Świat pod Rynkiem otwiera się, gdy zaliczysz wszystkie dziesięć dzielnic: zdany quiz w dzielnicy po terminie jej spotkania. Zaliczone: " + n + "/10."));
-    g.appendChild(el("p", null, "Na ostatnim spotkaniu (22.01.2027) Archiwistka poda kod dostępu: otwiera i kratę, i Archiwum Trybunału. Postęp zapisuje się tylko w tej przeglądarce."));
+    g.appendChild(el("p", null, "Na ostatnim spotkaniu (29.01.2027) Archiwistka poda kod dostępu: otwiera i kratę, i Archiwum Trybunału. Postęp zapisuje się tylko w tej przeglądarce."));
     sec.appendChild(g);
   }
 

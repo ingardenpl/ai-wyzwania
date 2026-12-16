@@ -589,7 +589,7 @@ html.zoom-on, html.zoom-on body { overflow: hidden; }
 @media (max-width: 600px) { .radio-v { display: none; } .radio-n { max-width: 9em; } .radio { left: 8px; bottom: 8px; } }
 @media print { .radio { display: none; } }
 html.ex-full-on .radio, html.zoom-on .radio { display: none; }
-@media (max-width: 640px) { html.mapa-wl .radio:not(.gra) { display: none; } }
+@media (max-width: 640px) { html.mapa-wl .radio:not(.gra), html.test-wl .radio:not(.gra) { display: none; } }
 
 /* ---------------------------------------------------------------- pasek „SIEĆ · AI na świecie” (ui.js) */
 .siec-pasek { display: flex; align-items: center; gap: 8px; margin: 8px 0 0; padding: 4px 6px 4px 10px; border: 1px solid var(--navy);
@@ -728,3 +728,17 @@ details.wiecej .toc { margin-top: 4px; }
 main p.muted:has(+ .toc.groups), main p.muted:has(+ .toc.filters) { margin: 0 0 6px; }
 main .toc.groups, main .toc.filters { margin: 0 0 18px; }
 .reg-rzad { margin-bottom: 16px; }
+
+/* ---------------------------------------------------------------- próbny test, plan do testu, notatki (12.2026) */
+.pt-start { display: grid; gap: 8px; justify-items: start; margin: 20px 0; }
+.pt-start select, .fc-plan-rzad input, #pt-typ { background: var(--bg-2); color: var(--ink); border: 1px solid var(--muted); padding: 8px 10px; font: inherit; min-height: 44px; color-scheme: dark; }
+.pt-zegar { position: sticky; top: 60px; z-index: 5; background: var(--bg); border: 1px solid var(--line); padding: 8px 12px; font-family: var(--mono); font-size: 0.9rem; }
+.q label.pt-blok { display: block; padding: 0; cursor: default; }
+.q label.pt-blok:hover { background: none; }
+.pt-odp { white-space: pre-wrap; border-left: 2px solid var(--line); padding-left: 12px; color: var(--muted); }
+#pt-root textarea, .notatki textarea { display: block; width: 100%; font: inherit; line-height: 1.5; padding: 10px 12px; border: 1px solid var(--muted); background: var(--bg-2); color: var(--ink); }
+.notatki label { display: block; margin: 14px 0 6px; font-weight: 600; }
+.fc-plan-rzad { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+@media (max-width: 720px) { .pt-zegar { top: 0; } }
+@media print { .pt-zegar { display: none; } }
+.cards.trzy { grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr)); }

@@ -57,6 +57,9 @@
 .reveal .slide-number { background: transparent; color: #5d6273; font-family: var(--r-main-font); font-size: 14px; }
 .reveal .progress { color: #8b1e3f; }
 
+/* Slajd z krótką tabelą, która ma być czytelna z ostatniego rzędu: `## Tytuł {.duza}` */
+.reveal section.duza table { font-size: 0.92em; width: 100%; }
+.reveal section.duza td, .reveal section.duza th { padding: 0.38em 0.6em; }
 /* Slajdy gęste: oznacz w Markdown jako `## Tytuł {.dense}` */
 .reveal section.dense { font-size: 0.84em; }
 .reveal section.dense img, .reveal section.dense svg { max-height: 300px; }
