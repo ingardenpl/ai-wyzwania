@@ -1,6 +1,27 @@
 {
- "aktualizacja": "2026-12-16T21:29Z",
+ "aktualizacja": "2026-12-17T07:46Z",
  "wpisy": [
+  {
+   "t": "Gemini Titanium: Google ma model AI do wykrywania luk, ale udostępni go tylko wybranym",
+   "u": "https://www.computerworld.pl/article/100056131/gemini-titanium-google-ma-model-ai-do-wykrywania-luk-ale-udostepni-go-tylko-wybranym.html",
+   "z": "Computerworld",
+   "d": "2026-12-17",
+   "j": "pl"
+  },
+  {
+   "t": "Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome | Stefan Stern",
+   "u": "https://www.theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia",
+   "z": "The Guardian",
+   "d": "2026-12-17",
+   "j": "en"
+  },
+  {
+   "t": "NemesIIS: Departament Sprawiedliwości USA potwierdza cyberatak. Włamanie miało wspierać narzędzie AI",
+   "u": "https://www.computerworld.pl/article/100056129/nemesiis-departament-sprawiedliwosci-usa-potwierdza-cyberatak-wlamanie-mialo-wspierac-narzedzie-ai.html",
+   "z": "Computerworld",
+   "d": "2026-12-17",
+   "j": "pl"
+  },
   {
    "t": "Warner plans AI focus as Senate Intel Committee chair",
    "u": "https://therecord.media/warner-senate-intelligence-ai",
@@ -86,13 +107,6 @@
    "j": "en"
   },
   {
-   "t": "Four states sue US and Chinese AI giants in demand for safety oversight",
-   "u": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
-   "z": "The Guardian",
-   "d": "2026-12-16",
-   "j": "en"
-  },
-  {
    "t": "Bots have taken over the internet. The data confirms it",
    "u": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
    "z": "MIT Technology Review",
@@ -142,13 +156,6 @@
    "j": "pl"
   },
   {
-   "t": "Samsung Galaxy AI Premium znika z One UI 9.5 w wersji beta",
-   "u": "https://www.computerworld.pl/article/100056096/samsung-galaxy-ai-premium-znika-z-one-ui-9-5-w-wersji-beta.html",
-   "z": "Computerworld",
-   "d": "2026-12-16",
-   "j": "pl"
-  },
-  {
    "t": "Why we need a science of selection",
    "u": "https://www.nature.com/articles/d41586-026-04043-6",
    "z": "Nature",
@@ -168,13 +175,6 @@
    "z": "Nature",
    "d": "2026-12-16",
    "j": "en"
-  },
-  {
-   "t": "AI widzi już pulpit pracownika. Jak ją wpuścić do firmy i nie stracić danych",
-   "u": "https://www.computerworld.pl/article/100056015/ai-widzi-juz-pulpit-pracownika-jak-ja-wpuscic-do-firmy-i-nie-stracic-danych.html",
-   "z": "Computerworld",
-   "d": "2026-12-15",
-   "j": "pl"
   },
   {
    "t": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
