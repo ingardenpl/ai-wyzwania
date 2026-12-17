@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-17T07:46Z",
+ "aktualizacja": "2026-12-17T07:48Z",
  "wpisy": [
   {
    "t": "Gemini Titanium: Google ma model AI do wykrywania luk, ale udostępni go tylko wybranym",
@@ -156,27 +156,6 @@
    "j": "pl"
   },
   {
-   "t": "Why we need a science of selection",
-   "u": "https://www.nature.com/articles/d41586-026-04043-6",
-   "z": "Nature",
-   "d": "2026-12-16",
-   "j": "en"
-  },
-  {
-   "t": "Beware of creating digital hells: why decent treatment of AI matters for human safety",
-   "u": "https://www.nature.com/articles/d41586-026-04044-5",
-   "z": "Nature",
-   "d": "2026-12-16",
-   "j": "en"
-  },
-  {
-   "t": "Conformational ensemble prediction for multidomain proteins and complexes",
-   "u": "https://www.nature.com/articles/s41586-026-11440-4",
-   "z": "Nature",
-   "d": "2026-12-16",
-   "j": "en"
-  },
-  {
    "t": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
    "u": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
    "z": "Ars Technica",
@@ -205,12 +184,35 @@
    "j": "pl"
   },
   {
-   "t": "What will AI do in 2027? Model collapse, cybersecurity hacks and physics revolution",
-   "u": "https://www.nature.com/articles/d41586-026-04069-w",
-   "z": "Nature",
-   "d": "2026-12-15",
+   "t": "Same Gig, Different Pay: How Algorithmic Wage Experiments Destabilize Nursing",
+   "u": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
+   "z": "AI Now Institute",
+   "d": "2026-12-14",
+   "j": "en"
+  },
+  {
+   "t": "Gry komputerowe uratują świat ;-) Badacze przetestowali sprytny sposób na zamulanie cyberataków prowadzonych z wykorzystaniem AI.",
+   "u": "https://sekurak.pl/gry-komputerowe-uratuja-swiat-badacze-przetestowali-sprytny-sposob-na-zamulanie-cyberatakow-prowadzonych-z-wykorzystaniem-ai/",
+   "z": "Sekurak",
+   "d": "2026-12-13",
+   "j": "pl"
+  },
+  {
+   "t": "AI Now’s Ajeet Singh, Advisor on Health and AI, Testifies Before New York City’s Committee on Health",
+   "u": "https://ainowinstitute.org/news/announcement/ai-nows-ajeet-singh-advisor-on-health-and-ai-testifies-before-new-york-citys-committee-on-health",
+   "z": "AI Now Institute",
+   "d": "2026-12-11",
+   "j": "en"
+  },
+  {
+   "t": "House Panel Warns US Not Ready for AI-Enabled Attack",
+   "u": "https://ainowinstitute.org/news/press/house-panel-warns-us-not-ready-for-ai-enabled-attack",
+   "z": "AI Now Institute",
+   "d": "2026-12-10",
    "j": "en"
   }
  ],
- "bledy": []
+ "bledy": [
+  "Nature: ParseError"
+ ]
 }
